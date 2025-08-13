@@ -1,0 +1,2135 @@
+src
+├── .git
+│   ├── hooks
+│   ├── info
+│   ├── logs
+│   │   └── refs
+│   │       ├── heads
+│   │       └── remotes
+│   │           └── origin
+│   ├── objects
+│   │   ├── 00
+│   │   ├── 01
+│   │   ├── 02
+│   │   ├── 03
+│   │   ├── 04
+│   │   ├── 05
+│   │   ├── 06
+│   │   ├── 07
+│   │   ├── 08
+│   │   ├── 09
+│   │   ├── 0a
+│   │   ├── 0b
+│   │   ├── 0c
+│   │   ├── 0d
+│   │   ├── 0e
+│   │   ├── 0f
+│   │   ├── 10
+│   │   ├── 11
+│   │   ├── 12
+│   │   ├── 13
+│   │   ├── 14
+│   │   ├── 15
+│   │   ├── 16
+│   │   ├── 17
+│   │   ├── 18
+│   │   ├── 19
+│   │   ├── 1a
+│   │   ├── 1b
+│   │   ├── 1c
+│   │   ├── 1d
+│   │   ├── 1e
+│   │   ├── 1f
+│   │   ├── 20
+│   │   ├── 21
+│   │   ├── 22
+│   │   ├── 23
+│   │   ├── 24
+│   │   ├── 25
+│   │   ├── 26
+│   │   ├── 27
+│   │   ├── 28
+│   │   ├── 29
+│   │   ├── 2a
+│   │   ├── 2b
+│   │   ├── 2c
+│   │   ├── 2d
+│   │   ├── 2e
+│   │   ├── 2f
+│   │   ├── 30
+│   │   ├── 31
+│   │   ├── 32
+│   │   ├── 33
+│   │   ├── 34
+│   │   ├── 35
+│   │   ├── 36
+│   │   ├── 37
+│   │   ├── 38
+│   │   ├── 39
+│   │   ├── 3a
+│   │   ├── 3b
+│   │   ├── 3c
+│   │   ├── 3d
+│   │   ├── 3e
+│   │   ├── 3f
+│   │   ├── 40
+│   │   ├── 41
+│   │   ├── 42
+│   │   ├── 43
+│   │   ├── 44
+│   │   ├── 45
+│   │   ├── 46
+│   │   ├── 47
+│   │   ├── 48
+│   │   ├── 49
+│   │   ├── 4a
+│   │   ├── 4b
+│   │   ├── 4c
+│   │   ├── 4d
+│   │   ├── 4e
+│   │   ├── 4f
+│   │   ├── 50
+│   │   ├── 51
+│   │   ├── 52
+│   │   ├── 54
+│   │   ├── 55
+│   │   ├── 56
+│   │   ├── 57
+│   │   ├── 58
+│   │   ├── 59
+│   │   ├── 5a
+│   │   ├── 5b
+│   │   ├── 5c
+│   │   ├── 5d
+│   │   ├── 5e
+│   │   ├── 5f
+│   │   ├── 60
+│   │   ├── 61
+│   │   ├── 62
+│   │   ├── 63
+│   │   ├── 64
+│   │   ├── 65
+│   │   ├── 66
+│   │   ├── 67
+│   │   ├── 68
+│   │   ├── 69
+│   │   ├── 6a
+│   │   ├── 6b
+│   │   ├── 6c
+│   │   ├── 6d
+│   │   ├── 6e
+│   │   ├── 6f
+│   │   ├── 70
+│   │   ├── 71
+│   │   ├── 72
+│   │   ├── 73
+│   │   ├── 74
+│   │   ├── 75
+│   │   ├── 76
+│   │   ├── 77
+│   │   ├── 78
+│   │   ├── 79
+│   │   ├── 7a
+│   │   ├── 7b
+│   │   ├── 7c
+│   │   ├── 7d
+│   │   ├── 7e
+│   │   ├── 7f
+│   │   ├── 80
+│   │   ├── 81
+│   │   ├── 82
+│   │   ├── 83
+│   │   ├── 84
+│   │   ├── 85
+│   │   ├── 86
+│   │   ├── 87
+│   │   ├── 88
+│   │   ├── 89
+│   │   ├── 8a
+│   │   ├── 8b
+│   │   ├── 8c
+│   │   ├── 8d
+│   │   ├── 8e
+│   │   ├── 8f
+│   │   ├── 90
+│   │   ├── 91
+│   │   ├── 92
+│   │   ├── 93
+│   │   ├── 94
+│   │   ├── 95
+│   │   ├── 96
+│   │   ├── 97
+│   │   ├── 98
+│   │   ├── 99
+│   │   ├── 9a
+│   │   ├── 9b
+│   │   ├── 9c
+│   │   ├── 9d
+│   │   ├── 9e
+│   │   ├── 9f
+│   │   ├── a0
+│   │   ├── a1
+│   │   ├── a2
+│   │   ├── a3
+│   │   ├── a4
+│   │   ├── a5
+│   │   ├── a6
+│   │   ├── a7
+│   │   ├── a8
+│   │   ├── a9
+│   │   ├── aa
+│   │   ├── ab
+│   │   ├── ac
+│   │   ├── ad
+│   │   ├── ae
+│   │   ├── af
+│   │   ├── b0
+│   │   ├── b1
+│   │   ├── b2
+│   │   ├── b3
+│   │   ├── b4
+│   │   ├── b5
+│   │   ├── b6
+│   │   ├── b7
+│   │   ├── b8
+│   │   ├── b9
+│   │   ├── ba
+│   │   ├── bb
+│   │   ├── bc
+│   │   ├── bd
+│   │   ├── be
+│   │   ├── bf
+│   │   ├── c0
+│   │   ├── c1
+│   │   ├── c2
+│   │   ├── c3
+│   │   ├── c4
+│   │   ├── c5
+│   │   ├── c6
+│   │   ├── c7
+│   │   ├── c8
+│   │   ├── c9
+│   │   ├── ca
+│   │   ├── cb
+│   │   ├── cc
+│   │   ├── cd
+│   │   ├── ce
+│   │   ├── cf
+│   │   ├── d0
+│   │   ├── d1
+│   │   ├── d2
+│   │   ├── d3
+│   │   ├── d4
+│   │   ├── d5
+│   │   ├── d6
+│   │   ├── d7
+│   │   ├── d8
+│   │   ├── d9
+│   │   ├── da
+│   │   ├── db
+│   │   ├── dc
+│   │   ├── dd
+│   │   ├── de
+│   │   ├── df
+│   │   ├── e0
+│   │   ├── e1
+│   │   ├── e2
+│   │   ├── e3
+│   │   ├── e4
+│   │   ├── e5
+│   │   ├── e6
+│   │   ├── e7
+│   │   ├── e8
+│   │   ├── e9
+│   │   ├── ea
+│   │   ├── eb
+│   │   ├── ec
+│   │   ├── ed
+│   │   ├── ee
+│   │   ├── ef
+│   │   ├── f0
+│   │   ├── f1
+│   │   ├── f2
+│   │   ├── f3
+│   │   ├── f4
+│   │   ├── f5
+│   │   ├── f6
+│   │   ├── f7
+│   │   ├── f8
+│   │   ├── f9
+│   │   ├── fa
+│   │   ├── fb
+│   │   ├── fc
+│   │   ├── fd
+│   │   ├── fe
+│   │   ├── ff
+│   │   ├── info
+│   │   └── pack
+│   └── refs
+│       ├── heads
+│       ├── remotes
+│       │   └── origin
+│       └── tags
+├── Core
+│   ├── Bilicisoft.Ozerka.OfferApp.Application
+│   │   ├── Abstractions
+│   │   │   ├── Email
+│   │   │   │   └── IEmailService.cs
+│   │   │   ├── ParaBirim
+│   │   │   │   └── IParaBirimService.cs
+│   │   │   ├── Services
+│   │   │   │   ├── Authentication
+│   │   │   │   │   ├── IExternalAuthentication.cs
+│   │   │   │   │   └── IInternalAuthentication.cs
+│   │   │   │   ├── IAltYukleniciService.cs
+│   │   │   │   ├── IAuthService.cs
+│   │   │   │   ├── IClaimService.cs
+│   │   │   │   ├── IDepoService.cs
+│   │   │   │   ├── IIdareService.cs
+│   │   │   │   ├── IIhaleService.cs
+│   │   │   │   ├── IKategoriService.cs
+│   │   │   │   ├── IMalzemeService.cs
+│   │   │   │   ├── IMusteriService.cs
+│   │   │   │   ├── IPozService.cs
+│   │   │   │   ├── IProjeDokumanService.cs
+│   │   │   │   ├── IProjeService.cs
+│   │   │   │   ├── IRoleService.cs
+│   │   │   │   ├── ISantiyeService.cs
+│   │   │   │   ├── ISiparisTalepTeklifService.cs
+│   │   │   │   ├── ISirketService.cs
+│   │   │   │   ├── ISirketTedarikciService.cs
+│   │   │   │   ├── ISozlesmeService.cs
+│   │   │   │   ├── IStokService.cs
+│   │   │   │   ├── ITalepDetayService.cs
+│   │   │   │   ├── ITalepDokumanService.cs
+│   │   │   │   ├── ITalepGiderService.cs
+│   │   │   │   ├── ITalepMalzemeDetayKontrolService.cs
+│   │   │   │   ├── ITalepMalzemeDetayService.cs
+│   │   │   │   ├── ITalepMalzemeDetayYorumService.cs
+│   │   │   │   ├── ITalepMalzemeService.cs
+│   │   │   │   ├── ITalepService.cs
+│   │   │   │   ├── ITalepTeklifService.cs
+│   │   │   │   ├── ITedarikciDokumanService.cs
+│   │   │   │   ├── ITedarikciKategoriService.cs
+│   │   │   │   ├── ITedarikciKisiService.cs
+│   │   │   │   ├── ITedarikciService.cs
+│   │   │   │   ├── ITedarikciSubeService.cs
+│   │   │   │   ├── ITeknikOfisSatinalmaService.cs
+│   │   │   │   ├── IUserNotService.cs
+│   │   │   │   ├── IUserService.cs
+│   │   │   │   ├── IYaklasikMaliyetService.cs
+│   │   │   │   └── User
+│   │   │   │       └── IGeneralUserService.cs
+│   │   │   ├── Storage
+│   │   │   │   ├── Azure
+│   │   │   │   │   └── IAzureStorage.cs
+│   │   │   │   ├── IStorage.cs
+│   │   │   │   ├── IStorageService.cs
+│   │   │   │   └── Local
+│   │   │   │       └── ILocalStorage.cs
+│   │   │   └── Token
+│   │   │       └── ITokenHandler.cs
+│   │   ├── Behavior
+│   │   │   └── ValidationBehavior.cs
+│   │   ├── CustomAttributes
+│   │   │   └── AuthorizeDefinitionAttribute.cs
+│   │   ├── DTOs
+│   │   │   ├── Claims
+│   │   │   │   └── ClaimDTO.cs
+│   │   │   ├── Dashboards
+│   │   │   │   └── DashboardVM.cs
+│   │   │   ├── Depos
+│   │   │   │   └── DepoDTO.cs
+│   │   │   ├── Idares
+│   │   │   │   └── IdareDTO.cs
+│   │   │   ├── Ihales
+│   │   │   │   └── IhaleDTO.cs
+│   │   │   ├── Kategoris
+│   │   │   │   └── KategoriDTO.cs
+│   │   │   ├── Malzemes
+│   │   │   │   └── MalzemeDTO.cs
+│   │   │   ├── Musteris
+│   │   │   │   └── MusteriDTO.cs
+│   │   │   ├── ParaBirims
+│   │   │   │   └── ParaBirimDTO.cs
+│   │   │   ├── Pozs
+│   │   │   │   └── PozDTO.cs
+│   │   │   ├── Projes
+│   │   │   │   └── ProjeDTO.cs
+│   │   │   ├── Roles
+│   │   │   │   └── RoleDTO.cs
+│   │   │   ├── Santiyes
+│   │   │   │   └── SantiyeDTO.cs
+│   │   │   ├── SiparisTalepTeklifs
+│   │   │   │   └── SiparisTalepTeklifDTO.cs
+│   │   │   ├── SirketTedarikcis
+│   │   │   │   └── SirketTedarikciDTO.cs
+│   │   │   ├── Sirkets
+│   │   │   │   └── SirketDTO.cs
+│   │   │   ├── Sozlesmes
+│   │   │   │   └── SozlesmeDTO.cs
+│   │   │   ├── Stoks
+│   │   │   │   └── StokDTO.cs
+│   │   │   ├── TalepDetays
+│   │   │   │   └── TalepDetayVM.cs
+│   │   │   ├── TalepDokumans
+│   │   │   │   └── TalepDokumanDTO.cs
+│   │   │   ├── TalepMalzemeDetayKontrols
+│   │   │   │   └── TalepMalzemeDetayKontrolDTO.cs
+│   │   │   ├── TalepMalzemeDetayYorums
+│   │   │   │   └── TalepMalzemeDetayYorumDTO.cs
+│   │   │   ├── TalepMalzemes
+│   │   │   │   └── TalepMalzemeDTO.cs
+│   │   │   ├── TalepTeklifs
+│   │   │   │   └── TalepTeklifDTO.cs
+│   │   │   ├── Taleps
+│   │   │   │   └── TalepDTO.cs
+│   │   │   ├── TedarikciDokumans
+│   │   │   │   └── TedarikciDokumanDTO.cs
+│   │   │   ├── TedarikciKisis
+│   │   │   │   └── TedarikciKisiVM.cs
+│   │   │   ├── TedarikciSubes
+│   │   │   │   └── TedarikciSubeVM.cs
+│   │   │   ├── Tedarikcis
+│   │   │   │   └── TedarikciDTO.cs
+│   │   │   ├── Token.cs
+│   │   │   ├── Users
+│   │   │   │   └── UserDTO.cs
+│   │   │   └── YaklasikMaliyets
+│   │   │       └── YaklasikMaliyetDTO.cs
+│   │   ├── Enums
+│   │   │   ├── ActionType.cs
+│   │   │   ├── LoginType.cs
+│   │   │   └── ResultType.cs
+│   │   ├── Exceptions
+│   │   │   ├── AppUser
+│   │   │   │   └── AppUserException.cs
+│   │   │   ├── AuthenticateErrorException.cs
+│   │   │   ├── BaseException.cs
+│   │   │   ├── NotFoundUserException.cs
+│   │   │   ├── Product
+│   │   │   │   └── ProductException.cs
+│   │   │   ├── User
+│   │   │   │   └── UserException.cs
+│   │   │   └── UserCreateFailedException.cs
+│   │   ├── Features
+│   │   │   ├── AltYukleniciPozAtamas
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── AssignPozToAltYuklenici
+│   │   │   │   │   │   ├── AssignPozToAltYukleniciCommandHandler.cs
+│   │   │   │   │   │   ├── AssignPozToAltYukleniciCommandRequest.cs
+│   │   │   │   │   │   └── AssignPozToAltYukleniciCommandResponse.cs
+│   │   │   │   │   └── RemovePozFromAltYuklenici
+│   │   │   │   │       ├── RemovePozFromAltYukleniciCommandHandler.cs
+│   │   │   │   │       ├── RemovePozFromAltYukleniciCommandRequest.cs
+│   │   │   │   │       └── RemovePozFromAltYukleniciCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetAltYukleniciPozAtamasByAltYukleniciSozlesmeId
+│   │   │   │       │   ├── GetPozAtamaBySozlesmeIdHandler.cs
+│   │   │   │       │   ├── GetPozAtamaBySozlesmeIdRequest.cs
+│   │   │   │       │   └── GetPozAtamaBySozlesmeIdResponse.cs
+│   │   │   │       └── GetPozMetrajWithoutAltYuklenici
+│   │   │   │           ├── GetPozMetrajWithoutAltYukleniciQueryHandler.cs
+│   │   │   │           ├── GetPozMetrajWithoutAltYukleniciQueryRequest.cs
+│   │   │   │           └── GetPozMetrajWithoutAltYukleniciQueryResponse.cs
+│   │   │   ├── AltYukleniciSozlesmes
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateAltYukleniciSozlesme
+│   │   │   │   │   │   ├── CreateAltYukleniciSozlesmeCommandHandler.cs
+│   │   │   │   │   │   ├── CreateAltYukleniciSozlesmeCommandRequest.cs
+│   │   │   │   │   │   └── CreateAltYukleniciSozlesmeCommandResponse.cs
+│   │   │   │   │   └── UpdateAltYukleniciSozlesme
+│   │   │   │   │       ├── UpdateAltYukleniciSozlesmeCommandHandler.cs
+│   │   │   │   │       ├── UpdateAltYukleniciSozlesmeCommandRequest.cs
+│   │   │   │   │       └── UpdateAltYukleniciSozlesmeCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetAltYukleniciSozlesmeById
+│   │   │   │       │   ├── GetAltYukleniciSozlesmeByIdQueryHandler.cs
+│   │   │   │       │   ├── GetAltYukleniciSozlesmeByIdQueryRequest.cs
+│   │   │   │       │   └── GetAltYukleniciSozlesmeByIdQueryResponse.cs
+│   │   │   │       └── GetAltYukleniciSozlesmeFilter
+│   │   │   │           ├── GetAltYukleniciSozlesmeFilterQueryHandler.cs
+│   │   │   │           ├── GetAltYukleniciSozlesmeFilterQueryRequest.cs
+│   │   │   │           └── GetAltYukleniciSozlesmeFilterQueryResponse.cs
+│   │   │   ├── Auth
+│   │   │   │   └── Commands
+│   │   │   │       ├── LoginRefreshTokenUser
+│   │   │   │       │   ├── LoginRefreshTokenUserCommandHandler.cs
+│   │   │   │       │   ├── LoginRefreshTokenUserCommandRequest.cs
+│   │   │   │       │   └── LoginRefreshTokenUserCommandResponse.cs
+│   │   │   │       └── LoginUser
+│   │   │   │           ├── LoginUserCommandHandler.cs
+│   │   │   │           ├── LoginUserCommandRequest.cs
+│   │   │   │           └── LoginUserCommandResponse.cs
+│   │   │   ├── Claims
+│   │   │   │   └── Queries
+│   │   │   │       └── GetClaims
+│   │   │   │           ├── GetClaimsQueryHandler.cs
+│   │   │   │           ├── GetClaimsQueryRequest.cs
+│   │   │   │           └── GetClaimsQueryResponse.cs
+│   │   │   ├── Dashboards
+│   │   │   │   └── Queries
+│   │   │   │       └── GetDashboardByTalep
+│   │   │   │           ├── GetDashboardByTalepQueryHandler.cs
+│   │   │   │           ├── GetDashboardByTalepQueryRequest.cs
+│   │   │   │           └── GetDashboardByTalepQueryResponse.cs
+│   │   │   ├── Depos
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateDepo
+│   │   │   │   │   │   ├── CreateDepoCommandHandler.cs
+│   │   │   │   │   │   ├── CreateDepoCommandRequest.cs
+│   │   │   │   │   │   └── CreateDepoCommandResponse.cs
+│   │   │   │   │   └── UpdateDepo
+│   │   │   │   │       ├── UpdateDepoCommandHandler.cs
+│   │   │   │   │       ├── UpdateDepoCommandRequest.cs
+│   │   │   │   │       └── UpdateDepoCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetDepoById
+│   │   │   │       │   ├── GetDepoByIdQueryHandler.cs
+│   │   │   │       │   ├── GetDepoByIdQueryRequest.cs
+│   │   │   │       │   └── GetDepoByIdQueryResponse.cs
+│   │   │   │       ├── GetDepoBySantiye
+│   │   │   │       │   ├── GetDepoBySantiyeQueryHandler.cs
+│   │   │   │       │   ├── GetDepoBySantiyeQueryRequest.cs
+│   │   │   │       │   └── GetDepoBySantiyeQueryResponse.cs
+│   │   │   │       └── GetDepoFilter
+│   │   │   │           ├── GetDepoFilterQueryHandler.cs
+│   │   │   │           ├── GetDepoFilterQueryRequest.cs
+│   │   │   │           └── GetDepoFilterQueryResponse.cs
+│   │   │   ├── DigerGiders
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateDigerGider
+│   │   │   │   │   │   ├── CreateDigerGiderCommandHandler.cs
+│   │   │   │   │   │   ├── CreateDigerGiderCommandRequest.cs
+│   │   │   │   │   │   └── CreateDigerGiderCommandResponse.cs
+│   │   │   │   │   ├── DeleteDigerGider
+│   │   │   │   │   │   ├── DeleteDigerGiderCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteDigerGiderCommandRequest.cs
+│   │   │   │   │   │   └── DeleteDigerGiderCommandResponse.cs
+│   │   │   │   │   └── UpdateDigerGider
+│   │   │   │   │       ├── UpdateDigerGiderCommandHandler.cs
+│   │   │   │   │       ├── UpdateDigerGiderCommandRequest.cs
+│   │   │   │   │       └── UpdateDigerGiderCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetDigerGidersByYaklasikMaliyetId
+│   │   │   │           ├── GetDigerGidersByYaklasikMaliyetIdQueryHandler.cs
+│   │   │   │           ├── GetDigerGidersByYaklasikMaliyetIdQueryRequest.cs
+│   │   │   │           └── GetDigerGidersByYaklasikMaliyetIdQueryResponse.cs
+│   │   │   ├── Idares
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateIdare
+│   │   │   │   │   │   ├── CreateIdareCommandHandler.cs
+│   │   │   │   │   │   ├── CreateIdareCommandRequest.cs
+│   │   │   │   │   │   └── CreateIdareCommandResponse.cs
+│   │   │   │   │   └── UpdateIdare
+│   │   │   │   │       ├── UpdateIdareCommandHandler.cs
+│   │   │   │   │       ├── UpdateIdareCommandRequest.cs
+│   │   │   │   │       └── UpdateIdareCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetIdareById
+│   │   │   │       │   ├── GetIdareByIdQueryHandler.cs
+│   │   │   │       │   ├── GetIdareByIdQueryRequest.cs
+│   │   │   │       │   └── GetIdareByIdQueryResponse.cs
+│   │   │   │       ├── GetIdareFilter
+│   │   │   │       │   ├── GetIdareFilterQueryHandler.cs
+│   │   │   │       │   ├── GetIdareFilterQueryRequest.cs
+│   │   │   │       │   └── GetIdareFilterQueryResponse.cs
+│   │   │   │       └── GetIdaresDropdown
+│   │   │   │           ├── GetIdaresDropdownQueryHandler.cs
+│   │   │   │           ├── GetIdaresDropdownQueryRequest.cs
+│   │   │   │           └── GetIdaresDropdownQueryResponse.cs
+│   │   │   ├── IhaleDokumans
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── DeleteIhaleDokuman
+│   │   │   │   │   │   ├── DeleteIhaleDokumanCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteIhaleDokumanCommandRequest.cs
+│   │   │   │   │   │   └── DeleteIhaleDokumanCommandResponse.cs
+│   │   │   │   │   └── UploadIhaleDokuman
+│   │   │   │   │       ├── UploadIhaleDokumanCommandHandler.cs
+│   │   │   │   │       ├── UploadIhaleDokumanCommandRequest.cs
+│   │   │   │   │       └── UploadIhaleDokumanCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetIhaleDokumansByIhaleId
+│   │   │   │           ├── GetIhaleDokumansByIhaleIdQueryHandler.cs
+│   │   │   │           ├── GetIhaleDokumansByIhaleIdQueryRequest.cs
+│   │   │   │           └── GetIhaleDokumansByIhaleIdQueryResponse.cs
+│   │   │   ├── Ihales
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateIhale
+│   │   │   │   │   │   ├── CreateIhaleCommandHandler.cs
+│   │   │   │   │   │   ├── CreateIhaleCommandRequest.cs
+│   │   │   │   │   │   └── CreateIhaleCommandResponse.cs
+│   │   │   │   │   └── UpdateIhale
+│   │   │   │   │       ├── UpdateIhaleCommandHandler.cs
+│   │   │   │   │       ├── UpdateIhaleCommandRequest.cs
+│   │   │   │   │       └── UpdateIhaleCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetIhaleById
+│   │   │   │       │   ├── GetIhaleByIdQueryHandler.cs
+│   │   │   │       │   ├── GetIhaleByIdQueryRequest.cs
+│   │   │   │       │   └── GetIhaleByIdQueryResponse.cs
+│   │   │   │       └── GetIhaleFilter
+│   │   │   │           ├── GetIhaleFilterQueryHandler.cs
+│   │   │   │           ├── GetIhaleFilterQueryRequest.cs
+│   │   │   │           └── GetIhaleFilterQueryResponse.cs
+│   │   │   ├── Kategoris
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateKategori
+│   │   │   │   │   │   ├── CreateKategoriCommandHandler.cs
+│   │   │   │   │   │   ├── CreateKategoriCommandRequest.cs
+│   │   │   │   │   │   └── CreateKategoriCommandResponse.cs
+│   │   │   │   │   ├── DeleteKategori
+│   │   │   │   │   │   ├── DeleteKategoriCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteKategoriCommandRequest.cs
+│   │   │   │   │   │   └── DeleteKategoriCommandResponse.cs
+│   │   │   │   │   └── UpdateKategori
+│   │   │   │   │       ├── UpdateKategoriCommandHandler.cs
+│   │   │   │   │       ├── UpdateKategoriCommandRequest.cs
+│   │   │   │   │       └── UpdateKategoriCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetKategoriById
+│   │   │   │       │   ├── GetKategoriByIdQueryHandler.cs
+│   │   │   │       │   ├── GetKategoriByIdQueryRequest.cs
+│   │   │   │       │   └── GetKategoriByIdQueryResponse.cs
+│   │   │   │       ├── GetKategoris
+│   │   │   │       │   ├── GetKategorisQueryHandler.cs
+│   │   │   │       │   ├── GetKategorisQueryRequest.cs
+│   │   │   │       │   └── GetKategorisQueryResponse.cs
+│   │   │   │       ├── GetKategorisDropdown
+│   │   │   │       │   ├── GetKategorisDropdownQueryHandler.cs
+│   │   │   │       │   ├── GetKategorisDropdownQueryRequest.cs
+│   │   │   │       │   └── GetKategorisDropdownQueryResponse.cs
+│   │   │   │       └── GetKategorisFilter
+│   │   │   │           ├── GetKategorisFilterQueryHandler.cs
+│   │   │   │           ├── GetKategorisFilterQueryRequest.cs
+│   │   │   │           └── GetKategorisFilterQueryResponse.cs
+│   │   │   ├── Malzemes
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateMalzeme
+│   │   │   │   │   │   ├── CreateMalzemeCommandHandler.cs
+│   │   │   │   │   │   ├── CreateMalzemeCommandRequest.cs
+│   │   │   │   │   │   └── CreateMalzemeCommandResponse.cs
+│   │   │   │   │   └── UpdateMalzeme
+│   │   │   │   │       ├── UpdateMalzemeCommandHandler.cs
+│   │   │   │   │       ├── UpdateMalzemeCommandRequest.cs
+│   │   │   │   │       └── UpdateMalzemeCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetMalzemeById
+│   │   │   │       │   ├── GetMalzemeByIdQueryHandler.cs
+│   │   │   │       │   ├── GetMalzemeByIdQueryRequest.cs
+│   │   │   │       │   └── GetMalzemeByIdQueryResponse.cs
+│   │   │   │       ├── GetMalzemeFilter
+│   │   │   │       │   ├── GetMalzemeFilterQueryHandler.cs
+│   │   │   │       │   ├── GetMalzemeFilterQueryRequest.cs
+│   │   │   │       │   └── GetMalzemeFilterQueryResponse.cs
+│   │   │   │       ├── GetMalzemeFilterByKategori
+│   │   │   │       │   ├── GetMalzemeFilterByKategoriQueryHandler.cs
+│   │   │   │       │   ├── GetMalzemeFilterByKategoriQueryRequest.cs
+│   │   │   │       │   └── GetMalzemeFilterByKategoriQueryResponse.cs
+│   │   │   │       └── GetMalzemeFilterBySirket
+│   │   │   │           ├── GetMalzemeFilterBySirketQueryHandler.cs
+│   │   │   │           ├── GetMalzemeFilterBySirketQueryRequest.cs
+│   │   │   │           └── GetMalzemeFilterBySirketQueryResponse.cs
+│   │   │   ├── MusteriYetkiliKisis
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateMusteriYetkiliKisi
+│   │   │   │   │   │   ├── CreateMusteriYetkiliKisiCommandHandler.cs
+│   │   │   │   │   │   ├── CreateMusteriYetkiliKisiCommandRequest.cs
+│   │   │   │   │   │   └── CreateMusteriYetkiliKisiCommandResponse.cs
+│   │   │   │   │   ├── DeleteMusteriYetkiliKisi
+│   │   │   │   │   │   ├── DeleteMusteriYetkiliKisiCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteMusteriYetkiliKisiCommandRequest.cs
+│   │   │   │   │   │   └── DeleteMusteriYetkiliKisiCommandResponse.cs
+│   │   │   │   │   └── UpdateMusteriYetkiliKisi
+│   │   │   │   │       ├── UpdateMusteriYetkiliKisiCommandHandler.cs
+│   │   │   │   │       ├── UpdateMusteriYetkiliKisiCommandRequest.cs
+│   │   │   │   │       └── UpdateMusteriYetkiliKisiCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetMusteriYetkiliKisisByMusteriId
+│   │   │   │           ├── GetMusteriYetkiliKisisByMusteriIdQueryHandler.cs
+│   │   │   │           ├── GetMusteriYetkiliKisisByMusteriIdQueryRequest.cs
+│   │   │   │           └── GetMusteriYetkiliKisisByMusteriIdQueryResponse.cs
+│   │   │   ├── Musteris
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateMusteri
+│   │   │   │   │   │   ├── CreateMusteriCommandHandler.cs
+│   │   │   │   │   │   ├── CreateMusteriCommandRequest.cs
+│   │   │   │   │   │   └── CreateMusteriCommandResponse.cs
+│   │   │   │   │   └── UpdateMusteri
+│   │   │   │   │       ├── UpdateMusteriCommandHandler.cs
+│   │   │   │   │       ├── UpdateMusteriCommandRequest.cs
+│   │   │   │   │       └── UpdateMusteriCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetMusteriById
+│   │   │   │       │   ├── GetMusteriByIdQueryHandler.cs
+│   │   │   │       │   ├── GetMusteriByIdQueryRequest.cs
+│   │   │   │       │   └── GetMusteriByIdQueryResponse.cs
+│   │   │   │       ├── GetMusteriFilter
+│   │   │   │       │   ├── GetMusteriFilterQueryHandler.cs
+│   │   │   │       │   ├── GetMusteriFilterQueryRequest.cs
+│   │   │   │       │   └── GetMusteriFilterQueryResponse.cs
+│   │   │   │       └── GetMusterisDropdown
+│   │   │   │           ├── GetMusterisDropdownQueryHandler.cs
+│   │   │   │           ├── GetMusterisDropdownQueryRequest.cs
+│   │   │   │           └── GetMusterisDropdownQueryResponse.cs
+│   │   │   ├── PozKitabis
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreatePozKitabi
+│   │   │   │   │   │   ├── CreatePozKitabiCommandHandler.cs
+│   │   │   │   │   │   ├── CreatePozKitabiCommandRequest.cs
+│   │   │   │   │   │   └── CreatePozKitabiCommandResponse.cs
+│   │   │   │   │   └── UpdatePozKitabi
+│   │   │   │   │       ├── UpdatePozKitabiCommandHandler.cs
+│   │   │   │   │       ├── UpdatePozKitabiCommandRequest.cs
+│   │   │   │   │       └── UpdatePozKitabiCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetPozKitabis
+│   │   │   │           ├── GetPozKitabisQueryHandler.cs
+│   │   │   │           ├── GetPozKitabisQueryRequest.cs
+│   │   │   │           └── GetPozKitabisQueryResponse.cs
+│   │   │   ├── PozMetrajs
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreatePozMetraj
+│   │   │   │   │   │   ├── CreatePozMetrajCommandHandler.cs
+│   │   │   │   │   │   ├── CreatePozMetrajCommandRequest.cs
+│   │   │   │   │   │   └── CreatePozMetrajCommandResponse.cs
+│   │   │   │   │   ├── DeletePozMetraj
+│   │   │   │   │   │   ├── DeletePozMetrajCommandHandler.cs
+│   │   │   │   │   │   ├── DeletePozMetrajCommandRequest.cs
+│   │   │   │   │   │   └── DeletePozMetrajCommandResponse.cs
+│   │   │   │   │   ├── SendToSatinalma
+│   │   │   │   │   │   ├── SendToSatinalmaCommandHandler.cs
+│   │   │   │   │   │   ├── SendToSatinalmaCommandRequest.cs
+│   │   │   │   │   │   └── SendToSatinalmaCommandResponse.cs
+│   │   │   │   │   └── UpdatePozMetraj
+│   │   │   │   │       ├── UpdatePozMetrajCommandHandler.cs
+│   │   │   │   │       ├── UpdatePozMetrajCommandRequest.cs
+│   │   │   │   │       └── UpdatePozMetrajCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetPozMetrajsByYaklasikMaliyetId
+│   │   │   │           ├── GetPozMetrajsByYaklasikMaliyetIdQueryHandler.cs
+│   │   │   │           ├── GetPozMetrajsByYaklasikMaliyetIdQueryRequest.cs
+│   │   │   │           └── GetPozMetrajsByYaklasikMaliyetIdQueryResponse.cs
+│   │   │   ├── Pozs
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreatePoz
+│   │   │   │   │   │   ├── CreatePozCommandHandler.cs
+│   │   │   │   │   │   ├── CreatePozCommandRequest.cs
+│   │   │   │   │   │   └── CreatePozCommandResponse.cs
+│   │   │   │   │   ├── UpdateBulkPrices
+│   │   │   │   │   │   ├── UpdateBulkPricesCommandHandler.cs
+│   │   │   │   │   │   ├── UpdateBulkPricesCommandRequest.cs
+│   │   │   │   │   │   └── UpdateBulkPricesCommandResponse.cs
+│   │   │   │   │   └── UpdatePoz
+│   │   │   │   │       ├── UpdatePozCommandHandler.cs
+│   │   │   │   │       ├── UpdatePozCommandRequest.cs
+│   │   │   │   │       └── UpdatePozCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetPozById
+│   │   │   │       │   ├── GetPozByIdQueryHandler.cs
+│   │   │   │       │   ├── GetPozByIdQueryRequest.cs
+│   │   │   │       │   └── GetPozByIdQueryResponse.cs
+│   │   │   │       └── GetPozFilter
+│   │   │   │           ├── GetPozFilterQueryHandler.cs
+│   │   │   │           ├── GetPozFilterQueryRequest.cs
+│   │   │   │           └── GetPozFilterQueryResponse.cs
+│   │   │   ├── ProjeDokumans
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateKlasor
+│   │   │   │   │   │   ├── CreateKlasorCommandHandler.cs
+│   │   │   │   │   │   ├── CreateKlasorCommandRequest.cs
+│   │   │   │   │   │   └── CreateKlasorCommandResponse.cs
+│   │   │   │   │   ├── DeleteKlasor
+│   │   │   │   │   │   ├── DeleteKlasorCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteKlasorCommandRequest.cs
+│   │   │   │   │   │   └── DeleteKlasorCommandResponse.cs
+│   │   │   │   │   ├── DeleteProjeDokuman
+│   │   │   │   │   │   ├── DeleteProjeDokumanCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteProjeDokumanCommandRequest.cs
+│   │   │   │   │   │   └── DeleteProjeDokumanCommandResponse.cs
+│   │   │   │   │   └── UploadProjeDokuman
+│   │   │   │   │       ├── UploadProjeDokumanCommandHandler.cs
+│   │   │   │   │       ├── UploadProjeDokumanCommandRequest.cs
+│   │   │   │   │       └── UploadProjeDokumanCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetKlasorYapi
+│   │   │   │       │   ├── GetKlasorYapiQueryHandler.cs
+│   │   │   │       │   ├── GetKlasorYapiQueryRequest.cs
+│   │   │   │       │   └── GetKlasorYapiQueryResponse.cs
+│   │   │   │       └── GetProjeDokumansByProjeId
+│   │   │   │           ├── GetProjeDokumansByProjeIdQueryHandler.cs
+│   │   │   │           ├── GetProjeDokumansByProjeIdQueryRequest.cs
+│   │   │   │           └── GetProjeDokumansByProjeIdQueryResponse.cs
+│   │   │   ├── ProjeYetkiliKisis
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateProjeYetkiliKisi
+│   │   │   │   │   │   ├── CreateProjeYetkiliKisiCommandHandler.cs
+│   │   │   │   │   │   ├── CreateProjeYetkiliKisiCommandRequest.cs
+│   │   │   │   │   │   └── CreateProjeYetkiliKisiCommandResponse.cs
+│   │   │   │   │   ├── DeleteProjeYetkiliKisi
+│   │   │   │   │   │   ├── DeleteProjeYetkiliKisiCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteProjeYetkiliKisiCommandRequest.cs
+│   │   │   │   │   │   └── DeleteProjeYetkiliKisiCommandResponse.cs
+│   │   │   │   │   └── UpdateProjeYetkiliKisi
+│   │   │   │   │       ├── UpdateProjeYetkiliKisiCommandHandler.cs
+│   │   │   │   │       ├── UpdateProjeYetkiliKisiCommandRequest.cs
+│   │   │   │   │       └── UpdateProjeYetkiliKisiCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetProjeYetkiliKisisByProjeId
+│   │   │   │           ├── GetProjeYetkiliKisisByProjeIdQueryHandler.cs
+│   │   │   │           ├── GetProjeYetkiliKisisByProjeIdQueryRequest.cs
+│   │   │   │           └── GetProjeYetkiliKisisByProjeIdQueryResponse.cs
+│   │   │   ├── Projes
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── ApproveProje
+│   │   │   │   │   │   ├── ApproveProjeCommandHandler.cs
+│   │   │   │   │   │   ├── ApproveProjeCommandRequest.cs
+│   │   │   │   │   │   └── ApproveProjeCommandResponse.cs
+│   │   │   │   │   ├── CreateProje
+│   │   │   │   │   │   ├── CreateProjeCommandHandler.cs
+│   │   │   │   │   │   ├── CreateProjeCommandRequest.cs
+│   │   │   │   │   │   └── CreateProjeCommandResponse.cs
+│   │   │   │   │   ├── SendToApproval
+│   │   │   │   │   │   ├── SendToApprovalCommandHandler.cs
+│   │   │   │   │   │   ├── SendToApprovalCommandRequest.cs
+│   │   │   │   │   │   └── SendToApprovalCommandResponse.cs
+│   │   │   │   │   └── UpdateProje
+│   │   │   │   │       ├── UpdateProjeCommandHandler.cs
+│   │   │   │   │       ├── UpdateProjeCommandRequest.cs
+│   │   │   │   │       └── UpdateProjeCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetProjeApprovalPending
+│   │   │   │       │   ├── GetProjeApprovalPendingQueryHandler.cs
+│   │   │   │       │   ├── GetProjeApprovalPendingQueryRequest.cs
+│   │   │   │       │   └── GetProjeApprovalPendingQueryResponse.cs
+│   │   │   │       ├── GetProjeById
+│   │   │   │       │   ├── GetProjeByIdQueryHandler.cs
+│   │   │   │       │   ├── GetProjeByIdQueryRequest.cs
+│   │   │   │       │   └── GetProjeByIdQueryResponse.cs
+│   │   │   │       └── GetProjeFilter
+│   │   │   │           ├── GetProjeFilterQueryHandler.cs
+│   │   │   │           ├── GetProjeFilterQueryRequest.cs
+│   │   │   │           └── GetProjeFilterQueryResponse.cs
+│   │   │   ├── Roles
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateRole
+│   │   │   │   │   │   ├── CreateRoleCommandHandler.cs
+│   │   │   │   │   │   ├── CreateRoleCommandRequest.cs
+│   │   │   │   │   │   └── CreateRoleCommandResponse.cs
+│   │   │   │   │   └── UpdateRole
+│   │   │   │   │       ├── UpdateRoleCommandHandler.cs
+│   │   │   │   │       ├── UpdateRoleCommandRequest.cs
+│   │   │   │   │       └── UpdateRoleCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetRoleById
+│   │   │   │       │   ├── GetRoleByIdQueryHandler.cs
+│   │   │   │       │   ├── GetRoleByIdQueryRequest.cs
+│   │   │   │       │   └── GetRoleByIdQueryResponse.cs
+│   │   │   │       └── GetRoles
+│   │   │   │           ├── GetRolesQueryHandler.cs
+│   │   │   │           ├── GetRolesQueryRequest.cs
+│   │   │   │           └── GetRolesQueryResponse.cs
+│   │   │   ├── Santiyes
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateSantiye
+│   │   │   │   │   │   ├── CreateSantiyeCommandHandler.cs
+│   │   │   │   │   │   ├── CreateSantiyeCommandRequest.cs
+│   │   │   │   │   │   └── CreateSantiyeCommandResponse.cs
+│   │   │   │   │   └── UpdateSantiye
+│   │   │   │   │       ├── UpdateSantiyeCommandHandler.cs
+│   │   │   │   │       ├── UpdateSantiyeCommandRequest.cs
+│   │   │   │   │       └── UpdateSantiyeCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetSantiyeById
+│   │   │   │       │   ├── GetSantiyeByIdQueryHandler.cs
+│   │   │   │       │   ├── GetSantiyeByIdQueryRequest.cs
+│   │   │   │       │   └── GetSantiyeByIdQueryResponse.cs
+│   │   │   │       ├── GetSantiyeBySef
+│   │   │   │       │   ├── GetSantiyeBySefQueryHandler.cs
+│   │   │   │       │   ├── GetSantiyeBySefQueryRequest.cs
+│   │   │   │       │   └── GetSantiyeBySefQueryResponse.cs
+│   │   │   │       ├── GetSantiyeFilter
+│   │   │   │       │   ├── GetSantiyeFilterQueryHandler.cs
+│   │   │   │       │   ├── GetSantiyeFilterQueryRequest.cs
+│   │   │   │       │   └── GetSantiyeFilterQueryResponse.cs
+│   │   │   │       └── GetSantiyesBySirketId
+│   │   │   │           ├── GetSantiyesBySirketIdQueryHandler.cs
+│   │   │   │           ├── GetSantiyesBySirketIdQueryRequest.cs
+│   │   │   │           └── GetSantiyesBySirketIdQueryResponse.cs
+│   │   │   ├── SiparisTalepTeklifs
+│   │   │   │   ├── Commands
+│   │   │   │   │   └── CreateOrUpdateSTT
+│   │   │   │   │       ├── CreateOrUpdateSTTCommandHandler.cs
+│   │   │   │   │       ├── CreateOrUpdateSTTCommandRequest.cs
+│   │   │   │   │       └── CreateOrUpdateSTTCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetSTTByIrsaliyeNo
+│   │   │   │       │   ├── GetSTTByIrsaliyeNoQueryHandler.cs
+│   │   │   │       │   ├── GetSTTByIrsaliyeNoQueryRequest.cs
+│   │   │   │       │   └── GetSTTByIrsaliyeNoQueryResponse.cs
+│   │   │   │       ├── GetSTTFilter
+│   │   │   │       │   ├── GetSTTFilterQueryHandler.cs
+│   │   │   │       │   ├── GetSTTFilterQueryRequest.cs
+│   │   │   │       │   └── GetSTTFilterQueryResponse.cs
+│   │   │   │       └── GetSTTListFilter
+│   │   │   │           ├── GetSTTListFilterQueryHandler.cs
+│   │   │   │           ├── GetSTTListFilterQueryRequest.cs
+│   │   │   │           └── GetSTTListFilterQueryResponse.cs
+│   │   │   ├── SirketTedarikci
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateSirketTedarikci
+│   │   │   │   │   │   ├── CreateSirketTedarikciCommandHandler.cs
+│   │   │   │   │   │   ├── CreateSirketTedarikciCommandRequest.cs
+│   │   │   │   │   │   └── CreateSirketTedarikciCommandResponse.cs
+│   │   │   │   │   ├── DeleteSirketTedarikci
+│   │   │   │   │   │   ├── DeleteSirketTedarikciCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteSirketTedarikciCommandRequest.cs
+│   │   │   │   │   │   └── DeleteSirketTedarikciCommandResponse.cs
+│   │   │   │   │   ├── SetPrimarySirketTedarikci
+│   │   │   │   │   │   ├── SetPrimarySirketTedarikciCommandHandler.cs
+│   │   │   │   │   │   ├── SetPrimarySirketTedarikciCommandRequest.cs
+│   │   │   │   │   │   └── SetPrimarySirketTedarikciCommandResponse.cs
+│   │   │   │   │   ├── UpdateBulkSirketTedarikci
+│   │   │   │   │   │   ├── UpdateBulkSirketTedarikciCommandHandler.cs
+│   │   │   │   │   │   ├── UpdateBulkSirketTedarikciCommandRequest.cs
+│   │   │   │   │   │   └── UpdateBulkSirketTedarikciCommandResponse.cs
+│   │   │   │   │   └── UpdateSirketTedarikci
+│   │   │   │   │       ├── UpdateSirketTedarikciCommandHandler.cs
+│   │   │   │   │       ├── UpdateSirketTedarikciCommandRequest.cs
+│   │   │   │   │       └── UpdateSirketTedarikciCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetSirketTedarikciById
+│   │   │   │       │   ├── GetSirketTedarikciByIdQueryHandler.cs
+│   │   │   │       │   ├── GetSirketTedarikciByIdQueryRequest.cs
+│   │   │   │       │   └── GetSirketTedarikciByIdQueryResponse.cs
+│   │   │   │       ├── GetSirketTedarikciFilter
+│   │   │   │       │   ├── GetSirketTedarikciFilterQueryHandler.cs
+│   │   │   │       │   ├── GetSirketTedarikciFilterQueryRequest.cs
+│   │   │   │       │   └── GetSirketTedarikciFilterQueryResponse.cs
+│   │   │   │       ├── GetSirketTedarikcisBySirket
+│   │   │   │       │   ├── GetSirketTedarikcisBySirketQueryHandler.cs
+│   │   │   │       │   ├── GetSirketTedarikcisBySirketQueryRequest.cs
+│   │   │   │       │   └── GetSirketTedarikcisBySirketQueryResponse.cs
+│   │   │   │       └── GetSirketTedarikcisByTedarikci
+│   │   │   │           ├── GetSirketTedarikcisByTedarikciQueryHandler.cs
+│   │   │   │           ├── GetSirketTedarikcisByTedarikciQueryRequest.cs
+│   │   │   │           └── GetSirketTedarikcisByTedarikciQueryResponse.cs
+│   │   │   ├── Sirkets
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateSirket
+│   │   │   │   │   │   ├── CreateSirketCommandHandler.cs
+│   │   │   │   │   │   ├── CreateSirketCommandRequest.cs
+│   │   │   │   │   │   └── CreateSirketCommandResponse.cs
+│   │   │   │   │   ├── DeleteSirket
+│   │   │   │   │   │   ├── DeleteSirketCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteSirketCommandRequest.cs
+│   │   │   │   │   │   └── DeleteSirketCommandResponse.cs
+│   │   │   │   │   ├── UpdateSirket
+│   │   │   │   │   │   ├── UpdateSirketCommandHandler.cs
+│   │   │   │   │   │   ├── UpdateSirketCommandRequest.cs
+│   │   │   │   │   │   └── UpdateSirketCommandResponse.cs
+│   │   │   │   │   └── UpdateSirketTedarikci
+│   │   │   │   │       ├── UpdateSirketTedarikciCommandHandler.cs
+│   │   │   │   │       ├── UpdateSirketTedarikciCommandRequest.cs
+│   │   │   │   │       └── UpdateSirketTedarikciCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetAllSirkets
+│   │   │   │       │   ├── GetAllSirketsQueryHandler.cs
+│   │   │   │       │   ├── GetAllSirketsQueryRequest.cs
+│   │   │   │       │   └── GetAllSirketsQueryResponse.cs
+│   │   │   │       ├── GetAssociatedTedarikcis
+│   │   │   │       │   ├── GetAssociatedTedarikcisQueryHandler.cs
+│   │   │   │       │   ├── GetAssociatedTedarikcisQueryRequest.cs
+│   │   │   │       │   └── GetAssociatedTedarikcisQueryResponse.cs
+│   │   │   │       ├── GetSirketById
+│   │   │   │       │   ├── GetSirketByIdQueryHandler.cs
+│   │   │   │       │   ├── GetSirketByIdQueryRequest.cs
+│   │   │   │       │   └── GetSirketByIdQueryResponse.cs
+│   │   │   │       └── GetSirketDropdown
+│   │   │   │           ├── GetSirketDropdownQueryHandler.cs
+│   │   │   │           ├── GetSirketDropdownQueryRequest.cs
+│   │   │   │           └── GetSirketDropdownQueryResponse.cs
+│   │   │   ├── SozlesmeDokumans
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── DeleteSozlesmeDokuman
+│   │   │   │   │   │   ├── DeleteSozlesmeDokumanCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteSozlesmeDokumanCommandRequest.cs
+│   │   │   │   │   │   └── DeleteSozlesmeDokumanCommandResponse.cs
+│   │   │   │   │   └── UploadSozlesmeDokuman
+│   │   │   │   │       ├── UploadSozlesmeDokumanCommandHandler.cs
+│   │   │   │   │       ├── UploadSozlesmeDokumanCommandRequest.cs
+│   │   │   │   │       └── UploadSozlesmeDokumanCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetSozlesmeDokumansBySozlesmeId
+│   │   │   │           ├── GetSozlesmeDokumansBySozlesmeIdQueryHandler.cs
+│   │   │   │           ├── GetSozlesmeDokumansBySozlesmeIdQueryRequest.cs
+│   │   │   │           └── GetSozlesmeDokumansBySozlesmeIdQueryResponse.cs
+│   │   │   ├── Sozlesmes
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateSozlesme
+│   │   │   │   │   │   ├── CreateSozlesmeCommandHandler.cs
+│   │   │   │   │   │   ├── CreateSozlesmeCommandRequest.cs
+│   │   │   │   │   │   └── CreateSozlesmeCommandResponse.cs
+│   │   │   │   │   ├── GenerateSozlesmeKapak
+│   │   │   │   │   │   ├── GenerateSozlesmeKapakCommandHandler.cs
+│   │   │   │   │   │   ├── GenerateSozlesmeKapakCommandRequest.cs
+│   │   │   │   │   │   └── GenerateSozlesmeKapakCommandResponse.cs
+│   │   │   │   │   └── UpdateSozlesme
+│   │   │   │   │       ├── UpdateSozlesmeCommandHandler.cs
+│   │   │   │   │       ├── UpdateSozlesmeCommandRequest.cs
+│   │   │   │   │       └── UpdateSozlesmeCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetSozlesmeById
+│   │   │   │       │   ├── GetSozlesmeByIdQueryHandler.cs
+│   │   │   │       │   ├── GetSozlesmeByIdQueryRequest.cs
+│   │   │   │       │   └── GetSozlesmeByIdQueryResponse.cs
+│   │   │   │       └── GetSozlesmeFilter
+│   │   │   │           ├── GetSozlesmeFilterQueryHandler.cs
+│   │   │   │           ├── GetSozlesmeFilterQueryRequest.cs
+│   │   │   │           └── GetSozlesmeFilterQueryResponse.cs
+│   │   │   ├── Stoks
+│   │   │   │   ├── Commands
+│   │   │   │   │   └── CreateStok
+│   │   │   │   │       ├── CreateStokCommandHandler.cs
+│   │   │   │   │       ├── CreateStokCommandRequest.cs
+│   │   │   │   │       └── CreateStokCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetDepoByStoks
+│   │   │   │       │   ├── GetDepoByStoksQueryHandler.cs
+│   │   │   │       │   ├── GetDepoByStoksQueryRequest.cs
+│   │   │   │       │   └── GetDepoByStoksQueryResponse.cs
+│   │   │   │       ├── GetDepoMalzemeById
+│   │   │   │       │   ├── GetDepoMalzemeByIdHandler.cs
+│   │   │   │       │   ├── GetDepoMalzemeByIdRequest.cs
+│   │   │   │       │   └── GetDepoMalzemeByIdResponse.cs
+│   │   │   │       └── GetStokByMalzemeAndDepo
+│   │   │   │           ├── GetStokByMalzemeAndDepoQueryHandler.cs
+│   │   │   │           ├── GetStokByMalzemeAndDepoQueryRequest.cs
+│   │   │   │           └── GetStokByMalzemeAndDepoQueryResponse.cs
+│   │   │   ├── TalepDetays
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetTalepDetayByTalepId
+│   │   │   │       │   ├── GetTalepDetayByTalepIdQueryHandler.cs
+│   │   │   │       │   ├── GetTalepDetayByTalepIdQueryRequest.cs
+│   │   │   │       │   └── GetTalepDetayByTalepIdQueryResponse.cs
+│   │   │   │       └── GetTalepDetaysBildirim
+│   │   │   │           ├── GetTalepDetaysBildirimQueryHandler.cs
+│   │   │   │           ├── GetTalepDetaysBildirimQueryRequest.cs
+│   │   │   │           └── GetTalepDetaysBildirimQueryResponse.cs
+│   │   │   ├── TalepDokumans
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── DeleteTalepDokuman
+│   │   │   │   │   │   ├── DeleteTalepDokumanCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteTalepDokumanCommandRequest.cs
+│   │   │   │   │   │   └── DeleteTalepDokumanCommandResponse.cs
+│   │   │   │   │   └── UploadTalepDokuman
+│   │   │   │   │       ├── UploadTalepDokumanCommandHandler.cs
+│   │   │   │   │       ├── UploadTalepDokumanCommandRequest.cs
+│   │   │   │   │       └── UploadTalepDokumanCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetTalepDokumanByTalepId
+│   │   │   │           ├── GetTalepDokumanByTalepIdQueryHandler.cs
+│   │   │   │           ├── GetTalepDokumanByTalepIdQueryRequest.cs
+│   │   │   │           └── GetTalepDokumanByTalepIdQueryResponse.cs
+│   │   │   ├── TalepGiders
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateOrUpdateTalepGider
+│   │   │   │   │   │   ├── CreateOrUpdateTalepGiderCommandHandler.cs
+│   │   │   │   │   │   ├── CreateOrUpdateTalepGiderCommandRequest.cs
+│   │   │   │   │   │   └── CreateOrUpdateTalepGiderCommandResponse.cs
+│   │   │   │   │   └── DeleteTalepGider
+│   │   │   │   │       ├── DeleteTalepGiderCommandHandler.cs
+│   │   │   │   │       ├── DeleteTalepGiderCommandRequest.cs
+│   │   │   │   │       └── DeleteTalepGiderCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetTalepGiderFilter
+│   │   │   │           ├── GetTalepGiderFilterQueryHandler.cs
+│   │   │   │           ├── GetTalepGiderFilterQueryRequest.cs
+│   │   │   │           └── GetTalepGiderFilterQueryResponse.cs
+│   │   │   ├── TalepMalzemeDetayKontrols
+│   │   │   │   └── Queries
+│   │   │   │       └── GetTMDKFilter
+│   │   │   │           ├── GetTMDKFilterQueryHandler.cs
+│   │   │   │           ├── GetTMDKFilterQueryRequest.cs
+│   │   │   │           └── GetTMDKFilterQueryResponse.cs
+│   │   │   ├── TalepMalzemeDetayYorums
+│   │   │   │   ├── Commands
+│   │   │   │   │   └── CreateTalepMalzemeDetayYorum
+│   │   │   │   │       ├── CreateTalepMalzemeDetayYorumCommandHandler.cs
+│   │   │   │   │       ├── CreateTalepMalzemeDetayYorumCommandRequest.cs
+│   │   │   │   │       └── CreateTalepMalzemeDetayYorumCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetTMDYorumsByTalepMalzemeId
+│   │   │   │       │   ├── GetTMDYorumsByTalepMalzemeIdHandler.cs
+│   │   │   │       │   ├── GetTMDYorumsByTalepMalzemeIdRequest.cs
+│   │   │   │       │   └── GetTMDYorumsByTalepMalzemeIdResponse.cs
+│   │   │   │       └── GetTalepMalzemeDetayYorumsById
+│   │   │   │           ├── GetTalepMalzemeDetayYorumsByIdQueryHandler.cs
+│   │   │   │           ├── GetTalepMalzemeDetayYorumsByIdQueryRequest.cs
+│   │   │   │           └── GetTalepMalzemeDetayYorumsByIdQueryResponse.cs
+│   │   │   ├── TalepMalzemeDetays
+│   │   │   │   └── Commands
+│   │   │   │       ├── UpdateRangeTMD
+│   │   │   │       │   ├── UpdateRangeTMDCommandHandler.cs
+│   │   │   │       │   ├── UpdateRangeTMDCommandRequest.cs
+│   │   │   │       │   └── UpdateRangeTMDCommandResponse.cs
+│   │   │   │       └── UpdateTMD
+│   │   │   │           ├── UpdateTMDCommandHandler.cs
+│   │   │   │           ├── UpdateTMDCommandRequest.cs
+│   │   │   │           └── UpdateTMDCommandResponse.cs
+│   │   │   ├── TalepMalzemes
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── AssignTalepMalzeme
+│   │   │   │   │   │   ├── AssignTalepMalzemeCommandHandler.cs
+│   │   │   │   │   │   ├── AssignTalepMalzemeCommandRequest.cs
+│   │   │   │   │   │   └── AssignTalepMalzemeCommandResponse.cs
+│   │   │   │   │   ├── CreateTalepMalzeme
+│   │   │   │   │   │   ├── CreateTalepMalzemeHandler.cs
+│   │   │   │   │   │   ├── CreateTalepMalzemeRequest.cs
+│   │   │   │   │   │   └── CreateTalepMalzemeResponse.cs
+│   │   │   │   │   ├── DeleteTalepMalzeme
+│   │   │   │   │   │   ├── DeleteTalepMalzemeCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteTalepMalzemeCommandRequest.cs
+│   │   │   │   │   │   └── DeleteTalepMalzemeCommandResponse.cs
+│   │   │   │   │   └── UpdateTalepMalzeme
+│   │   │   │   │       ├── UpdateTalepMalzemeCommandHandler.cs
+│   │   │   │   │       ├── UpdateTalepMalzemeCommandRequest.cs
+│   │   │   │   │       └── UpdateTalepMalzemeCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetTalepMalzemeByTalepId
+│   │   │   │           ├── GetTalepMalzemeByTalepIdCommandHandler.cs
+│   │   │   │           ├── GetTalepMalzemeByTalepIdCommandRequest.cs
+│   │   │   │           └── GetTalepMalzemeByTalepIdCommandResponse.cs
+│   │   │   ├── TalepTeklifDokumans
+│   │   │   │   └── Queries
+│   │   │   │       └── GetTalepTeklifDokumansByTedarikci
+│   │   │   │           ├── GetTalepTeklifDokumansByTedarikciQueryHandler.cs
+│   │   │   │           ├── GetTalepTeklifDokumansByTedarikciQueryRequest.cs
+│   │   │   │           └── GetTalepTeklifDokumansByTedarikciQueryResponse.cs
+│   │   │   ├── TalepTeklifs
+│   │   │   │   ├── Commands
+│   │   │   │   │   └── UploadTalepTeklifDokuman
+│   │   │   │   │       ├── UploadTalepTeklifDokumanCommandHandler.cs
+│   │   │   │   │       ├── UploadTalepTeklifDokumanCommandRequest.cs
+│   │   │   │   │       └── UploadTalepTeklifDokumanCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetTalepTeklifByTedarikci
+│   │   │   │       │   ├── GetTalepTeklifByTedarikciQueryHandler.cs
+│   │   │   │       │   ├── GetTalepTeklifByTedarikciQueryRequest.cs
+│   │   │   │       │   └── GetTalepTeklifByTedarikciQueryResponse.cs
+│   │   │   │       ├── GetTalepTeklifDetay
+│   │   │   │       │   ├── GetTalepTeklifDetayQueryHandler.cs
+│   │   │   │       │   ├── GetTalepTeklifDetayQueryRequest.cs
+│   │   │   │       │   └── GetTalepTeklifDetayQueryResponse.cs
+│   │   │   │       └── GetTalepTeklifDokumansByTalepTeklifId
+│   │   │   │           ├── GetTalepTeklifDokumansByTalepTeklifIdQueryHandler.cs
+│   │   │   │           ├── GetTalepTeklifDokumansByTalepTeklifIdQueryRequest.cs
+│   │   │   │           └── GetTalepTeklifDokumansByTalepTeklifIdQueryResponse.cs
+│   │   │   ├── Taleps
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CheckTalep
+│   │   │   │   │   │   ├── CheckTalepCommandHandler.cs
+│   │   │   │   │   │   ├── CheckTalepCommandRequest.cs
+│   │   │   │   │   │   └── CheckTalepCommandResponse.cs
+│   │   │   │   │   ├── CreateTalep
+│   │   │   │   │   │   ├── CreateTalepCommandHandler.cs
+│   │   │   │   │   │   ├── CreateTalepCommandRequest.cs
+│   │   │   │   │   │   └── CreateTalepCommandResponse.cs
+│   │   │   │   │   ├── CreateTalepTedarikci
+│   │   │   │   │   │   ├── CreateTalepTedarikciCommandHandler.cs
+│   │   │   │   │   │   ├── CreateTalepTedarikciCommandRequest.cs
+│   │   │   │   │   │   └── CreateTalepTedarikciCommandResponse.cs
+│   │   │   │   │   ├── DeleteTalep
+│   │   │   │   │   │   ├── DeleteTalepCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteTalepCommandRequest.cs
+│   │   │   │   │   │   └── DeleteTalepCommandResponse.cs
+│   │   │   │   │   ├── UpdateTalep
+│   │   │   │   │   │   ├── UpdateTalepCommandHandler.cs
+│   │   │   │   │   │   ├── UpdateTalepCommandRequest.cs
+│   │   │   │   │   │   └── UpdateTalepCommandResponse.cs
+│   │   │   │   │   └── UpdateTalepBySatis
+│   │   │   │   │       ├── UpdateTalepBySatisCommandHandler.cs
+│   │   │   │   │       ├── UpdateTalepBySatisCommandRequest.cs
+│   │   │   │   │       └── UpdateTalepBySatisCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetTalepById
+│   │   │   │       │   ├── GetTalepByIdQueryHandler.cs
+│   │   │   │       │   ├── GetTalepByIdQueryRequest.cs
+│   │   │   │       │   └── GetTalepByIdQueryResponse.cs
+│   │   │   │       ├── GetTalepDetailById
+│   │   │   │       │   ├── GetTalepDetailByIdQueryHandler.cs
+│   │   │   │       │   ├── GetTalepDetailByIdQueryRequest.cs
+│   │   │   │       │   └── GetTalepDetailByIdQueryResponse.cs
+│   │   │   │       ├── GetTalepFilter
+│   │   │   │       │   ├── GetTalepFilterQueryHandler.cs
+│   │   │   │       │   ├── GetTalepFilterQueryRequest.cs
+│   │   │   │       │   └── GetTalepFilterQueryResponse.cs
+│   │   │   │       ├── GetTalepKontrolList
+│   │   │   │       │   ├── GetTalepKontrolListQueryHandler.cs
+│   │   │   │       │   ├── GetTalepKontrolListQueryRequest.cs
+│   │   │   │       │   └── GetTalepKontrolListQueryResponse.cs
+│   │   │   │       └── GetTalepsByTalepId
+│   │   │   │           ├── GetTalepsByTalepIdQueryHandler.cs
+│   │   │   │           ├── GetTalepsByTalepIdQueryRequest.cs
+│   │   │   │           └── GetTalepsByTalepIdQueryResponse.cs
+│   │   │   ├── TedarikciDokumans
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateTedarikciDokuman
+│   │   │   │   │   │   ├── CreateTedarikciDokumanCommandHandler.cs
+│   │   │   │   │   │   ├── CreateTedarikciDokumanCommandRequest.cs
+│   │   │   │   │   │   └── CreateTedarikciDokumanCommandResponse.cs
+│   │   │   │   │   └── UpdateTedarikciDokumans
+│   │   │   │   │       ├── UpdateTedarikciDokumansCommandHandler.cs
+│   │   │   │   │       ├── UpdateTedarikciDokumansCommandRequest.cs
+│   │   │   │   │       └── UpdateTedarikciDokumansCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetTedarikciDokumanByYetkili
+│   │   │   │       │   ├── GetTedarikciDokumanByYetkiliQueryHandler.cs
+│   │   │   │       │   ├── GetTedarikciDokumanByYetkiliQueryRequest.cs
+│   │   │   │       │   └── GetTedarikciDokumanByYetkiliQueryResponse.cs
+│   │   │   │       └── GetTedarikciDokumanFilters
+│   │   │   │           ├── GetTedarikciDokumanFiltersQueryHandler.cs
+│   │   │   │           ├── GetTedarikciDokumanFiltersQueryRequest.cs
+│   │   │   │           └── GetTedarikciDokumanFiltersQueryResponse.cs
+│   │   │   ├── TedarikciKategoris
+│   │   │   │   ├── Commands
+│   │   │   │   │   └── CreateOrUpdateTedarikciKategori
+│   │   │   │   │       ├── CreateOrUpdateTedarikciKategoriCommandHandler.cs
+│   │   │   │   │       ├── CreateOrUpdateTedarikciKategoriCommandRequest.cs
+│   │   │   │   │       └── CreateOrUpdateTedarikciKategoriCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetTedarikciKategoriByTedarikciId
+│   │   │   │           ├── GetTedarikciKategoriByTedarikciIdQueryHandler.cs
+│   │   │   │           ├── GetTedarikciKategoriByTedarikciIdQueryRequest.cs
+│   │   │   │           └── GetTedarikciKategoriByTedarikciIdQueryResponse.cs
+│   │   │   ├── TedarikciKisis
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateTedarikciKisi
+│   │   │   │   │   │   ├── CreateTedarikciKisiCommandHandler.cs
+│   │   │   │   │   │   ├── CreateTedarikciKisiCommandRequest.cs
+│   │   │   │   │   │   └── CreateTedarikciKisiCommandResponse.cs
+│   │   │   │   │   └── DeleteTedarikciKisi
+│   │   │   │   │       ├── DeleteTedarikciKisiCommandHandler.cs
+│   │   │   │   │       ├── DeleteTedarikciKisiCommandRequest.cs
+│   │   │   │   │       └── DeleteTedarikciKisiCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetTedarikciKisiFilter
+│   │   │   │           ├── GetTedarikciKisiFilterQueryHandler.cs
+│   │   │   │           ├── GetTedarikciKisiFilterQueryRequest.cs
+│   │   │   │           └── GetTedarikciKisiFilterQueryResponse.cs
+│   │   │   ├── TedarikciSubes
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateTedarikciSube
+│   │   │   │   │   │   ├── CreateTedarikciSubeCommandHandler.cs
+│   │   │   │   │   │   ├── CreateTedarikciSubeCommandRequest.cs
+│   │   │   │   │   │   └── CreateTedarikciSubeCommandResponse.cs
+│   │   │   │   │   └── DeleteTedarikciSube
+│   │   │   │   │       ├── DeleteTedarikciSubeCommandHandler.cs
+│   │   │   │   │       ├── DeleteTedarikciSubeCommandRequest.cs
+│   │   │   │   │       └── DeleteTedarikciSubeCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetTedarikciSubeFilter
+│   │   │   │           ├── GetTedarikciSubeFilterQueryHandler.cs
+│   │   │   │           ├── GetTedarikciSubeFilterQueryRequest.cs
+│   │   │   │           └── GetTedarikciSubeFilterQueryResponse.cs
+│   │   │   ├── Tedarikcis
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateTedarikci
+│   │   │   │   │   │   ├── CreateTedarikciCommandHandler.cs
+│   │   │   │   │   │   ├── CreateTedarikciCommandRequest.cs
+│   │   │   │   │   │   └── CreateTedarikciCommandResponse.cs
+│   │   │   │   │   ├── DeleteTedarikci
+│   │   │   │   │   │   ├── DeleteTedarikciCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteTedarikciCommandRequest.cs
+│   │   │   │   │   │   └── DeleteTedarikciCommandResponse.cs
+│   │   │   │   │   ├── UpdateTedarikci
+│   │   │   │   │   │   ├── UpdateTedarikciCommandHandler.cs
+│   │   │   │   │   │   ├── UpdateTedarikciCommandRequest.cs
+│   │   │   │   │   │   └── UpdateTedarikciCommandResponse.cs
+│   │   │   │   │   └── UpdateTedarikciSirket
+│   │   │   │   │       ├── UpdateTedarikciSirketCommandHandler.cs
+│   │   │   │   │       ├── UpdateTedarikciSirketCommandRequest.cs
+│   │   │   │   │       └── UpdateTedarikciSirketCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetAllTedarikcis
+│   │   │   │       │   ├── GetAllTedarikcisQueryHandler.cs
+│   │   │   │       │   ├── GetAllTedarikcisQueryRequest.cs
+│   │   │   │       │   └── GetAllTedarikcisQueryResponse.cs
+│   │   │   │       ├── GetAssociatedSirkets
+│   │   │   │       │   ├── GetAssociatedSirketsQueryHandler.cs
+│   │   │   │       │   ├── GetAssociatedSirketsQueryRequest.cs
+│   │   │   │       │   └── GetAssociatedSirketsQueryResponse.cs
+│   │   │   │       ├── GetTedarikciById
+│   │   │   │       │   ├── GetTedarikciByIdQueryHandler.cs
+│   │   │   │       │   ├── GetTedarikciByIdQueryRequest.cs
+│   │   │   │       │   └── GetTedarikciByIdQueryResponse.cs
+│   │   │   │       ├── GetTedarikciByKategori
+│   │   │   │       │   ├── GetTedarikciByKategoriQueryHandler.cs
+│   │   │   │       │   ├── GetTedarikciByKategoriQueryRequest.cs
+│   │   │   │       │   └── GetTedarikciByKategoriQueryResponse.cs
+│   │   │   │       ├── GetTedarikciDetailById
+│   │   │   │       │   ├── GetTedarikciDetailByIdQueryHandler.cs
+│   │   │   │       │   ├── GetTedarikciDetailByIdQueryRequest.cs
+│   │   │   │       │   └── GetTedarikciDetailByIdQueryResponse.cs
+│   │   │   │       └── GetTedarikciFilter
+│   │   │   │           ├── GetTedarikciFilterQueryHandler.cs
+│   │   │   │           ├── GetTedarikciFilterQueryRequest.cs
+│   │   │   │           └── GetTedarikciFilterQueryResponse.cs
+│   │   │   ├── TeklifTaleps
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateTalepTeklif
+│   │   │   │   │   │   ├── CreateTalepTeklifCommandHandler.cs
+│   │   │   │   │   │   ├── CreateTalepTeklifCommandRequest.cs
+│   │   │   │   │   │   └── CreateTalepTeklifCommandResponse.cs
+│   │   │   │   │   └── SelectTalepTeklif
+│   │   │   │   │       ├── SelectTalepTeklifCommandHandler.cs
+│   │   │   │   │       ├── SelectTalepTeklifCommandRequest.cs
+│   │   │   │   │       └── SelectTalepTeklifCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetSelectTalepTeklif
+│   │   │   │       │   ├── GetSelectTalepTeklifQueryHandler.cs
+│   │   │   │       │   ├── GetSelectTalepTeklifQueryRequest.cs
+│   │   │   │       │   └── GetSelectTalepTeklifQueryResponse.cs
+│   │   │   │       ├── GetTalepByTedarikci
+│   │   │   │       │   ├── GetTalepByTedarikciQueryHandler.cs
+│   │   │   │       │   ├── GetTalepByTedarikciQueryRequest.cs
+│   │   │   │       │   └── GetTalepByTedarikciQueryResponse.cs
+│   │   │   │       ├── GetTalepTeklifCompare
+│   │   │   │       │   ├── GetTalepTeklifCompareQueryHandler.cs
+│   │   │   │       │   ├── GetTalepTeklifCompareQueryRequest.cs
+│   │   │   │       │   └── GetTalepTeklifCompareQueryResponse.cs
+│   │   │   │       ├── GetTalepTeklifMalzemeDetay
+│   │   │   │       │   ├── GetTalepTeklifMalzemeDetayQueryHandler.cs
+│   │   │   │       │   ├── GetTalepTeklifMalzemeDetayQueryRequest.cs
+│   │   │   │       │   └── GetTalepTeklifMalzemeDetayQueryResponse.cs
+│   │   │   │       ├── GetTalepTeklifResume
+│   │   │   │       │   ├── GetTalepTeklifResumeQueryHandler.cs
+│   │   │   │       │   ├── GetTalepTeklifResumeQueryRequest.cs
+│   │   │   │       │   └── GetTalepTeklifResumeQueryResponse.cs
+│   │   │   │       └── GetTeklifTalepFilter
+│   │   │   │           ├── GetTeklifTalepFilterQueryHandler.cs
+│   │   │   │           ├── GetTeklifTalepFilterQueryRequest.cs
+│   │   │   │           └── GetTeklifTalepFilterQueryResponse.cs
+│   │   │   ├── TeknikOfisSatinalma
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateTalepFromPozMetraj
+│   │   │   │   │   │   ├── CreateTalepFromPozMetrajCommandHandler.cs
+│   │   │   │   │   │   ├── CreateTalepFromPozMetrajCommandRequest.cs
+│   │   │   │   │   │   └── CreateTalepFromPozMetrajCommandResponse.cs
+│   │   │   │   │   └── UpdatePozMetrajPricesFromTeklif
+│   │   │   │   │       ├── UpdatePozMetrajPricesFromTeklifCommandHandler.cs
+│   │   │   │   │       ├── UpdatePozMetrajPricesFromTeklifCommandRequest.cs
+│   │   │   │   │       └── UpdatePozMetrajPricesFromTeklifCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetPozMetrajTaleps
+│   │   │   │           ├── GetPozMetrajTalepsQueryHandler.cs
+│   │   │   │           ├── GetPozMetrajTalepsQueryRequest.cs
+│   │   │   │           └── GetPozMetrajTalepsQueryResponse.cs
+│   │   │   ├── UserNots
+│   │   │   │   ├── Commands
+│   │   │   │   │   └── CreateUserNot
+│   │   │   │   │       ├── CreateUserNotCommandHandler.cs
+│   │   │   │   │       ├── CreateUserNotCommandRequest.cs
+│   │   │   │   │       └── CreateUserNotCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       └── GetUserNots
+│   │   │   │           ├── GetUserNotsQueryHandler.cs
+│   │   │   │           ├── GetUserNotsQueryRequest.cs
+│   │   │   │           └── GetUserNotsQueryResponse.cs
+│   │   │   ├── Users
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── CreateUser
+│   │   │   │   │   │   ├── CreateUserCommandHandler.cs
+│   │   │   │   │   │   ├── CreateUserCommandRequest.cs
+│   │   │   │   │   │   └── CreateUserCommandResponse.cs
+│   │   │   │   │   ├── DeleteUser
+│   │   │   │   │   │   ├── DeleteUserCommandHandler.cs
+│   │   │   │   │   │   ├── DeleteUserCommandRequest.cs
+│   │   │   │   │   │   └── DeleteUserCommandResponse.cs
+│   │   │   │   │   └── UpdateUser
+│   │   │   │   │       ├── UpdateUserCommandHandler.cs
+│   │   │   │   │       ├── UpdateUserCommandRequest.cs
+│   │   │   │   │       └── UpdateUserCommandResponse.cs
+│   │   │   │   └── Queries
+│   │   │   │       ├── GetTeknikOfisUsers
+│   │   │   │       │   ├── GetTeknikOfisUsersQueryHandler.cs
+│   │   │   │       │   ├── GetTeknikOfisUsersQueryRequest.cs
+│   │   │   │       │   └── GetTeknikOfisUsersQueryResponse.cs
+│   │   │   │       ├── GetUserById
+│   │   │   │       │   ├── GetUserByIdQueryHandler.cs
+│   │   │   │       │   ├── GetUserByIdQueryRequest.cs
+│   │   │   │       │   └── GetUserByIdQueryResponse.cs
+│   │   │   │       ├── GetUserFilter
+│   │   │   │       │   ├── GetUserFilterQueryHandler.cs
+│   │   │   │       │   ├── GetUserFilterQueryRequest.cs
+│   │   │   │       │   └── GetUserFilterQueryResponse.cs
+│   │   │   │       └── GetUsers
+│   │   │   │           ├── GetUsersQueryHandler.cs
+│   │   │   │           ├── GetUsersQueryRequest.cs
+│   │   │   │           └── GetUsersQueryResponse.cs
+│   │   │   └── YaklasikMaliyets
+│   │   │       ├── Commands
+│   │   │       │   ├── CreateYaklasikMaliyet
+│   │   │       │   │   ├── CreateYaklasikMaliyetCommandHandler.cs
+│   │   │       │   │   ├── CreateYaklasikMaliyetCommandRequest.cs
+│   │   │       │   │   └── CreateYaklasikMaliyetCommandResponse.cs
+│   │   │       │   └── UpdateYaklasikMaliyet
+│   │   │       │       ├── UpdateYaklasikMaliyetCommandHandler.cs
+│   │   │       │       ├── UpdateYaklasikMaliyetCommandRequest.cs
+│   │   │       │       └── UpdateYaklasikMaliyetCommandResponse.cs
+│   │   │       └── Queries
+│   │   │           ├── GetPursantajTablosu
+│   │   │           │   ├── GetPursantajTablosuQueryHandler.cs
+│   │   │           │   ├── GetPursantajTablosuQueryRequest.cs
+│   │   │           │   └── GetPursantajTablosuQueryResponse.cs
+│   │   │           ├── GetYaklasikMaliyetById
+│   │   │           │   ├── GetYaklasikMaliyetByIdQueryHandler.cs
+│   │   │           │   ├── GetYaklasikMaliyetByIdQueryRequest.cs
+│   │   │           │   └── GetYaklasikMaliyetByIdQueryResponse.cs
+│   │   │           ├── GetYaklasikMaliyetFilter
+│   │   │           │   ├── GetYaklasikMaliyetFilterQueryHandler.cs
+│   │   │           │   ├── GetYaklasikMaliyetFilterQueryRequest.cs
+│   │   │           │   └── GetYaklasikMaliyetFilterQueryResponse.cs
+│   │   │           └── GetYaklasikMaliyetOzet
+│   │   │               ├── GetYaklasikMaliyetOzetQueryHandler.cs
+│   │   │               ├── GetYaklasikMaliyetOzetQueryRequest.cs
+│   │   │               └── GetYaklasikMaliyetOzetQueryResponse.cs
+│   │   ├── Mapping
+│   │   │   └── GeneralMapping.cs
+│   │   ├── Repositories
+│   │   │   ├── AltYukleniciPozAtamas
+│   │   │   │   ├── IAltYukleniciPozAtamaReadRepository.cs
+│   │   │   │   └── IAltYukleniciPozAtamaWriteRepository.cs
+│   │   │   ├── AltYukleniciSozlesmes
+│   │   │   │   ├── IAltYukleniciSozlesmeReadRepository.cs
+│   │   │   │   └── IAltYukleniciSozlesmeWriteRepository.cs
+│   │   │   ├── Claims
+│   │   │   │   ├── IClaimReadRepository.cs
+│   │   │   │   └── IClaimWriteRepository.cs
+│   │   │   ├── DepoSirkets
+│   │   │   │   └── IDepoSirketWriteRepository.cs
+│   │   │   ├── Depos
+│   │   │   │   ├── IDepoReadRepository.cs
+│   │   │   │   └── IDepoWriteRepository.cs
+│   │   │   ├── DigerGiders
+│   │   │   │   ├── IDigerGiderReadRepository.cs
+│   │   │   │   └── IDigerGiderWriteRepository.cs
+│   │   │   ├── Dokumans
+│   │   │   │   ├── IDokumanReadRepository.cs
+│   │   │   │   └── IDokumanWriteRepository.cs
+│   │   │   ├── IReadRepository.cs
+│   │   │   ├── IRepository.cs
+│   │   │   ├── IWriteRepository.cs
+│   │   │   ├── Idares
+│   │   │   │   ├── IIdareReadRepository.cs
+│   │   │   │   └── IIdareWriteRepository.cs
+│   │   │   ├── IhaleDokumans
+│   │   │   │   ├── IIhaleDokumanReadRepository.cs
+│   │   │   │   └── IIhaleDokumanWriteRepository.cs
+│   │   │   ├── Ihales
+│   │   │   │   ├── IIhaleReadRepository.cs
+│   │   │   │   └── IIhaleWriteRepository.cs
+│   │   │   ├── Kategoris
+│   │   │   │   ├── IKategoriReadRepository.cs
+│   │   │   │   └── IKategoriWriteRepository.cs
+│   │   │   ├── Malzemes
+│   │   │   │   ├── IMalzemeReadRepository.cs
+│   │   │   │   └── IMalzemeWriteRepository.cs
+│   │   │   ├── MusteriYetkiliKisis
+│   │   │   │   ├── IMusteriYetkiliKisiReadRepository.cs
+│   │   │   │   └── IMusteriYetkiliKisiWriteRepository.cs
+│   │   │   ├── Musteris
+│   │   │   │   ├── IMusteriReadRepository.cs
+│   │   │   │   └── IMusteriWriteRepository.cs
+│   │   │   ├── PozKitabis
+│   │   │   │   ├── IPozKitabiReadRepository.cs
+│   │   │   │   └── IPozKitabiWriteRepository.cs
+│   │   │   ├── PozMetrajs
+│   │   │   │   ├── IPozMetrajReadRepository.cs
+│   │   │   │   └── IPozMetrajWriteRepository.cs
+│   │   │   ├── Pozs
+│   │   │   │   ├── IPozReadRepository.cs
+│   │   │   │   └── IPozWriteRepository.cs
+│   │   │   ├── ProjeDokumans
+│   │   │   │   ├── IProjeDokumanReadRepository.cs
+│   │   │   │   └── IProjeDokumanWriteRepository.cs
+│   │   │   ├── ProjeOnays
+│   │   │   │   ├── IProjeOnayReadRepository.cs
+│   │   │   │   └── IProjeOnayWriteRepository.cs
+│   │   │   ├── ProjeYetkiliKisis
+│   │   │   │   ├── IProjeYetkiliKisiReadRepository.cs
+│   │   │   │   └── IProjeYetkiliKisiWriteRepository.cs
+│   │   │   ├── Projes
+│   │   │   │   ├── IProjeReadRepository.cs
+│   │   │   │   └── IProjeWriteRepository.cs
+│   │   │   ├── SantiyeIdares
+│   │   │   │   └── ISantiyeIdareWriteRepository.cs
+│   │   │   ├── SantiyeSirkets
+│   │   │   │   └── ISantiyeSirketWriteRepository.cs
+│   │   │   ├── Santiyes
+│   │   │   │   ├── ISantiyeReadRepository.cs
+│   │   │   │   └── ISantiyeWriteRepository.cs
+│   │   │   ├── SiparisTalepTeklifs
+│   │   │   │   ├── ISiparisTalepTeklifReadRepository.cs
+│   │   │   │   └── ISiparisTalepTeklifWriteRepository.cs
+│   │   │   ├── SirketTedarikcis
+│   │   │   │   ├── ISirketTedarikciReadRepository.cs
+│   │   │   │   └── ISirketTedarikciWriteRepository.cs
+│   │   │   ├── Sirkets
+│   │   │   │   ├── ISirketReadRepository.cs
+│   │   │   │   └── ISirketWriteRepository.cs
+│   │   │   ├── SozlesmeDokumans
+│   │   │   │   ├── ISozlesmeDokumanReadRepository.cs
+│   │   │   │   └── ISozlesmeDokumanWriteRepository.cs
+│   │   │   ├── Sozlesmes
+│   │   │   │   ├── ISozlesmeReadRepository.cs
+│   │   │   │   └── ISozlesmeWriteRepository.cs
+│   │   │   ├── Stoks
+│   │   │   │   ├── IStokReadRepository.cs
+│   │   │   │   └── IStokWriteRepository.cs
+│   │   │   ├── TalepDetays
+│   │   │   │   └── ITalepDetayReadRepository.cs
+│   │   │   ├── TalepDokumans
+│   │   │   │   ├── ITalepDokumanReadRepository.cs
+│   │   │   │   └── ITalepDokumanWriteRepository.cs
+│   │   │   ├── TalepGiders
+│   │   │   │   ├── ITalepGiderReadRepository.cs
+│   │   │   │   └── ITalepGiderWriteRepository.cs
+│   │   │   ├── TalepMalzemeDetayKontrols
+│   │   │   │   └── ITalepMalzemeDetayKontrolReadRepository.cs
+│   │   │   ├── TalepMalzemeDetayYorums
+│   │   │   │   ├── ITalepMalzemeDetayYorumReadRepository.cs
+│   │   │   │   └── ITalepMalzemeDetayYorumWriteRepository.cs
+│   │   │   ├── TalepMalzemeDetays
+│   │   │   │   ├── ITalepMalzemeDetayReadRepository.cs
+│   │   │   │   └── ITalepMalzemeDetayWriteRepository.cs
+│   │   │   ├── TalepMalzemes
+│   │   │   │   ├── ITalepMalzemeReadRepository.cs
+│   │   │   │   └── ITalepMalzemeWriteRepository.cs
+│   │   │   ├── TalepTeklifs
+│   │   │   │   ├── ITalepTeklifReadRepository.cs
+│   │   │   │   └── ITalepTeklifWriteRepository.cs
+│   │   │   ├── Taleps
+│   │   │   │   ├── ITalepReadRepository.cs
+│   │   │   │   └── ITalepWriteRepository.cs
+│   │   │   ├── TedarikciDokumans
+│   │   │   │   ├── ITedarikciDokumanReadRepository.cs
+│   │   │   │   └── ITedarikciDokumanWriteRepository.cs
+│   │   │   ├── TedarikciKategoris
+│   │   │   │   ├── ITedarikciKategoriReadRepository.cs
+│   │   │   │   └── ITedarikciKategoriWriteRepository.cs
+│   │   │   ├── TedarikciKisis
+│   │   │   │   ├── ITedarikciKisiReadRepository.cs
+│   │   │   │   └── ITedarikciKisiWriteRepository.cs
+│   │   │   ├── TedarikciSubes
+│   │   │   │   ├── ITedarikciSubeReadRepository.cs
+│   │   │   │   └── ITedarikciSubeWriteRepository.cs
+│   │   │   ├── Tedarikcis
+│   │   │   │   ├── ITedarikciReadRepository.cs
+│   │   │   │   └── ITedarikciWriteRepository.cs
+│   │   │   ├── UserNots
+│   │   │   │   ├── IUserNotReadRepository.cs
+│   │   │   │   └── IUserNotWriteRepository.cs
+│   │   │   ├── Users
+│   │   │   │   └── IDokumanReadRepository.cs
+│   │   │   └── YaklasikMaliyets
+│   │   │       ├── IYaklasikMaliyetReadRepository.cs
+│   │   │       └── IYaklasikMaliyetWriteRepository.cs
+│   │   ├── RequestParameters
+│   │   │   └── PageableQueryRequest.cs
+│   │   ├── ServiceRegistration.cs
+│   │   ├── UnitOfWork
+│   │   │   └── IUnitOfWork.cs
+│   │   ├── Utility
+│   │   │   └── IClientUtility.cs
+│   │   ├── Validators
+│   │   │   └── Product
+│   │   │       └── CreateProductValidator.cs
+│   │   ├── ViewModels
+│   │   │   └── Products
+│   │   │       ├── VM_Create_Product.cs
+│   │   │       └── VM_Update_Product.cs
+│   │   ├── Wrappers
+│   │   │   ├── BaseResponse.cs
+│   │   │   ├── ErrorResponse.cs
+│   │   │   ├── ListResponse.cs
+│   │   │   ├── PagedResponse.cs
+│   │   │   └── SingleResponse.cs
+│   │   ├── bin
+│   │   │   └── Debug
+│   │   │       └── net6.0
+│   │   └── obj
+│   │       └── Debug
+│   │           └── net6.0
+│   │               ├── .NETCoreApp,Version=v6.0.AssemblyAttributes.cs
+│   │               ├── Bilicisoft.Ozerka.OfferApp.Application.AssemblyInfo.cs
+│   │               ├── Bilicisoft.Ozerka.OfferApp.Application.GlobalUsings.g.cs
+│   │               ├── ref
+│   │               └── refint
+│   └── Bilicisoft.Ozerka.OfferApp.Domain
+│       ├── Entities
+│       │   ├── AltYukleniciPozAtama.cs
+│       │   ├── AltYukleniciSozlesme.cs
+│       │   ├── Claim.cs
+│       │   ├── Common
+│       │   │   └── BaseEntity.cs
+│       │   ├── Depo.cs
+│       │   ├── DepoMalzemeStok.cs
+│       │   ├── DepoMalzemeStokDetay.cs
+│       │   ├── DepoSirket.cs
+│       │   ├── DigerGider.cs
+│       │   ├── Dokuman.cs
+│       │   ├── Idare.cs
+│       │   ├── Ihale.cs
+│       │   ├── IhaleDokuman.cs
+│       │   ├── Kategori.cs
+│       │   ├── Malzeme.cs
+│       │   ├── Musteri.cs
+│       │   ├── MusteriYetkiliKisi.cs
+│       │   ├── Poz.cs
+│       │   ├── PozKitabi.cs
+│       │   ├── PozMetraj.cs
+│       │   ├── Proje.cs
+│       │   ├── ProjeDokuman.cs
+│       │   ├── ProjeOnay.cs
+│       │   ├── ProjeYetkiliKisi.cs
+│       │   ├── Role.cs
+│       │   ├── Santiye.cs
+│       │   ├── SantiyeIdare.cs
+│       │   ├── SantiyeSirket.cs
+│       │   ├── SiparisTalepTeklif.cs
+│       │   ├── Sirket.cs
+│       │   ├── SirketTedarikci.cs
+│       │   ├── Sozlesme.cs
+│       │   ├── SozlesmeDokuman.cs
+│       │   ├── Talep.cs
+│       │   ├── TalepDetay.cs
+│       │   ├── TalepDokuman.cs
+│       │   ├── TalepGider.cs
+│       │   ├── TalepMalzeme.cs
+│       │   ├── TalepMalzemeDetay.cs
+│       │   ├── TalepMalzemeDetayKontrol.cs
+│       │   ├── TalepMalzemeDetayYorum.cs
+│       │   ├── TalepNot.cs
+│       │   ├── TalepTedarikci.cs
+│       │   ├── TalepTeklif.cs
+│       │   ├── TalepTeklifDokuman.cs
+│       │   ├── TalepUser.cs
+│       │   ├── Tedarikci.cs
+│       │   ├── TedarikciDokuman.cs
+│       │   ├── TedarikciKategori.cs
+│       │   ├── TedarikciKisi.cs
+│       │   ├── TedarikciSube.cs
+│       │   ├── User.cs
+│       │   ├── UserNot.cs
+│       │   ├── UserRole.cs
+│       │   ├── UserSantiye.cs
+│       │   └── YaklasikMaliyet.cs
+│       ├── Enums
+│       │   ├── BaseEnum.cs
+│       │   ├── CommonStatus.cs
+│       │   ├── EnumAuthorityModule.cs
+│       │   ├── EnumAvansDurumu.cs
+│       │   ├── EnumBirim.cs
+│       │   ├── EnumFiyatFarki.cs
+│       │   ├── EnumGider.cs
+│       │   ├── EnumGiderTuru.cs
+│       │   ├── EnumIhaleDokumanTuru.cs
+│       │   ├── EnumKdv.cs
+│       │   ├── EnumMalzemeDurum.cs
+│       │   ├── EnumMusteriTur.cs
+│       │   ├── EnumOdemeSekli.cs
+│       │   ├── EnumParaBirim.cs
+│       │   ├── EnumProjeDoktorTuru.cs
+│       │   ├── EnumProjeDurum.cs
+│       │   ├── EnumProjeOnayDurumu.cs
+│       │   ├── EnumProjeOnayTuru.cs
+│       │   ├── EnumProjeRolu.cs
+│       │   ├── EnumRol.cs
+│       │   ├── EnumSantiyeCesit.cs
+│       │   ├── EnumSiparisDurum.cs
+│       │   ├── EnumSozlesmeDokumanTuru.cs
+│       │   ├── EnumSozlesmeImzaDurumu.cs
+│       │   ├── EnumSozlesmeTuru.cs
+│       │   ├── EnumStokTip.cs
+│       │   ├── EnumStokTur.cs
+│       │   ├── EnumTalepDetay.cs
+│       │   ├── EnumTalepDurum.cs
+│       │   ├── EnumTalepMalzemeDetayDurum.cs
+│       │   ├── EnumTalepTip.cs
+│       │   ├── EnumTeminatTuru.cs
+│       │   └── EnumVade.cs
+│       ├── bin
+│       │   └── Debug
+│       │       └── net6.0
+│       └── obj
+│           └── Debug
+│               └── net6.0
+│                   ├── .NETCoreApp,Version=v6.0.AssemblyAttributes.cs
+│                   ├── Bilicisoft.Ozerka.OfferApp.Domain.AssemblyInfo.cs
+│                   ├── Bilicisoft.Ozerka.OfferApp.Domain.GlobalUsings.g.cs
+│                   ├── ref
+│                   └── refint
+├── Infrastructure
+│   ├── Bilicisoft.Ozerka.OfferApp.Infrastructure
+│   │   ├── Enums
+│   │   │   └── StorageType.cs
+│   │   ├── Filters
+│   │   │   └── ValidationFilter.cs
+│   │   ├── Operations
+│   │   │   └── NameOperation.cs
+│   │   ├── ServiceRegistration.cs
+│   │   ├── Services
+│   │   │   ├── Email
+│   │   │   │   └── EmailService.cs
+│   │   │   ├── FileService.cs
+│   │   │   ├── ParaBirim
+│   │   │   │   └── ParaBirimService.cs
+│   │   │   ├── Storage
+│   │   │   │   ├── Azure
+│   │   │   │   │   └── AzureStorage.cs
+│   │   │   │   ├── Local
+│   │   │   │   │   └── LocalStorage.cs
+│   │   │   │   ├── Storage.cs
+│   │   │   │   └── StorageService.cs
+│   │   │   └── Token
+│   │   │       └── TokenHandler.cs
+│   │   ├── bin
+│   │   │   └── Debug
+│   │   │       └── net6.0
+│   │   └── obj
+│   │       └── Debug
+│   │           └── net6.0
+│   │               ├── .NETCoreApp,Version=v6.0.AssemblyAttributes.cs
+│   │               ├── Bilicisoft.Ozerka.OfferApp.Infrastructure.AssemblyInfo.cs
+│   │               ├── Bilicisoft.Ozerka.OfferApp.Infrastructure.GlobalUsings.g.cs
+│   │               ├── ref
+│   │               └── refint
+│   └── Bilicisoft.Ozerka.OfferApp.Persistance
+│       ├── Configuration.cs
+│       ├── Configurations
+│       │   ├── AltYukleniciPozAtamaConfiguration.cs
+│       │   ├── AltYukleniciSozlesmeConfiguration.cs
+│       │   ├── DepoConfiguration.cs
+│       │   ├── DepoMalzemeStokConfiguration.cs
+│       │   ├── DepoMalzemeStokDetayConfiguration.cs
+│       │   ├── DepoSirketConfiguration.cs
+│       │   ├── DigerGiderConfiguration.cs
+│       │   ├── DokumanConfiguration.cs
+│       │   ├── IhaleConfiguration.cs
+│       │   ├── IhaleDokumanConfiguration.cs
+│       │   ├── KategoriConfiguration.cs
+│       │   ├── MalzemeConfiguration.cs
+│       │   ├── MusteriConfiguration.cs
+│       │   ├── MusteriYetkiliKisiConfiguration.cs
+│       │   ├── PozConfiguration.cs
+│       │   ├── PozKitabiConfiguration.cs
+│       │   ├── PozMetrajConfiguration.cs
+│       │   ├── ProjeConfiguration.cs
+│       │   ├── ProjeDokumanConfiguration.cs
+│       │   ├── ProjeOnayConfiguration.cs
+│       │   ├── ProjeYetkiliKisiConfiguration.cs
+│       │   ├── SantiyeConfiguration.cs
+│       │   ├── SantiyeIdareConfiguration.cs
+│       │   ├── SantiyeSirketConfiguration.cs
+│       │   ├── SiparisTalepTeklifConfiguration.cs
+│       │   ├── SirketConfiguration.cs
+│       │   ├── SozlesmeConfiguration.cs
+│       │   ├── SozlesmeDokumanConfiguration.cs
+│       │   ├── TalepConfiguration.cs
+│       │   ├── TalepDetayConfiguration.cs
+│       │   ├── TalepDokumanConfiguration.cs
+│       │   ├── TalepGiderConfiguration.cs
+│       │   ├── TalepMalzemeConfiguration.cs
+│       │   ├── TalepMalzemeDetayConfiguration.cs
+│       │   ├── TalepMalzemeDetayKontrolConfiguration.cs
+│       │   ├── TalepMalzemeDetayYorumConfiguration.cs
+│       │   ├── TalepNotConfiguration.cs
+│       │   ├── TalepTedarikciConfiguration.cs
+│       │   ├── TalepTeklifConfiguration.cs
+│       │   ├── TalepTeklifDokumanConfiguration.cs
+│       │   ├── TalepUserConfiguration.cs
+│       │   ├── TedarikciConfiguration.cs
+│       │   ├── TedarikciDokumanConfiguration.cs
+│       │   ├── TedarikciKategoriConfiguration.cs
+│       │   ├── TedarikciKisiConfiguration.cs
+│       │   ├── TedarikciSubeConfiguration.cs
+│       │   ├── UserNotConfiguration.cs
+│       │   ├── UserSantiyeConfiguration.cs
+│       │   └── YaklasikMaliyetConfiguration.cs
+│       ├── Contexts
+│       │   └── BilicisoftSPKDbContext.cs
+│       ├── DesignTimeDbContextFactory.cs
+│       ├── Migrations
+│       │   ├── 20250227093007_ali-3.Designer.cs
+│       │   ├── 20250227093007_ali-3.cs
+│       │   ├── 20250227093727_ali-4.Designer.cs
+│       │   ├── 20250227093727_ali-4.cs
+│       │   ├── 20250227094141_ali-5.Designer.cs
+│       │   ├── 20250227094141_ali-5.cs
+│       │   ├── 20250317114222_ali-6.Designer.cs
+│       │   ├── 20250317114222_ali-6.cs
+│       │   ├── 20250321071442_add-sirket-to-malzeme.Designer.cs
+│       │   ├── 20250321071442_add-sirket-to-malzeme.cs
+│       │   ├── 20250328080057_addsirkettotedarikci.Designer.cs
+│       │   ├── 20250328080057_addsirkettotedarikci.cs
+│       │   ├── 20250328095422_add-sirkettedarikci.Designer.cs
+│       │   ├── 20250328095422_add-sirkettedarikci.cs
+│       │   ├── 20250509151614_Ali7.Designer.cs
+│       │   ├── 20250509151614_Ali7.cs
+│       │   ├── 20250509152811_TeknikOfis.Designer.cs
+│       │   ├── 20250509152811_TeknikOfis.cs
+│       │   ├── 20250519152855_Yaklasik-Maliyet.Designer.cs
+│       │   ├── 20250519152855_Yaklasik-Maliyet.cs
+│       │   ├── 20250519165407_EnumBirim.Designer.cs
+│       │   ├── 20250519165407_EnumBirim.cs
+│       │   ├── 20250520075236_MakeTalep-Optional.Designer.cs
+│       │   ├── 20250520075236_MakeTalep-Optional.cs
+│       │   └── BilicisoftSPKDbContextModelSnapshot.cs
+│       ├── Repositories
+│       │   ├── AltYukleniciPozAtamas
+│       │   │   ├── AltYukleniciPozAtamaReadRepository.cs
+│       │   │   └── AltYukleniciPozAtamaWriteRepository.cs
+│       │   ├── AltYukleniciSozlesmes
+│       │   │   ├── AltYukleniciSozlesmeReadRepository.cs
+│       │   │   └── AltYukleniciSozlesmeWriteRepository.cs
+│       │   ├── Claims
+│       │   │   ├── ClaimReadRepository.cs
+│       │   │   └── ClaimWriteRepository.cs
+│       │   ├── DepoSirkets
+│       │   │   └── DepoSirketWriteRepository.cs
+│       │   ├── Depos
+│       │   │   ├── DepoReadRepository.cs
+│       │   │   └── DepoWriteRepository.cs
+│       │   ├── DigerGiders
+│       │   │   ├── DigerGiderReadRepository.cs
+│       │   │   └── DigerGiderWriteRepository.cs
+│       │   ├── Dokuman
+│       │   │   ├── DigerGiderWriteRepository.cs
+│       │   │   └── DokumanReadRepository.cs
+│       │   ├── Idares
+│       │   │   ├── IdareReadRepository.cs
+│       │   │   └── IdareWriteRepository.cs
+│       │   ├── IhaleDokumans
+│       │   │   ├── IhaleDokumanReadRepository.cs
+│       │   │   └── IhaleDokumanWriteRepository.cs
+│       │   ├── Ihales
+│       │   │   ├── IhaleReadRepository.cs
+│       │   │   └── IhaleWriteRepository.cs
+│       │   ├── Kategoris
+│       │   │   ├── KategoriReadRepository.cs
+│       │   │   └── KategoriWriteRepository.cs
+│       │   ├── Malzemes
+│       │   │   ├── MalzemeReadRepository.cs
+│       │   │   └── MalzemeWriteRepository.cs
+│       │   ├── MusteriYetkiliKisis
+│       │   │   ├── MusteriYetkiliKisiReadRepository.cs
+│       │   │   └── MusteriYetkiliKisiWriteRepository.cs
+│       │   ├── Musteris
+│       │   │   ├── MusteriReadRepository.cs
+│       │   │   └── MusteriWriteRepository.cs
+│       │   ├── PozKitabis
+│       │   │   ├── PozKitabiReadRepository.cs
+│       │   │   └── PozKitabiWriteRepository.cs
+│       │   ├── PozMetrajs
+│       │   │   ├── PozMetrajReadRepository.cs
+│       │   │   └── PozMetrajWriteRepository.cs
+│       │   ├── Pozs
+│       │   │   ├── PozReadRepository.cs
+│       │   │   └── PozWriteRepository.cs
+│       │   ├── ProjeDokumans
+│       │   │   ├── ProjeDokumanReadRepository.cs
+│       │   │   └── ProjeDokumanWriteRepository.cs
+│       │   ├── ProjeOnays
+│       │   │   ├── ProjeOnayReadRepository.cs
+│       │   │   └── ProjeOnayWriteRepository.cs
+│       │   ├── ProjeYetkiliKisis
+│       │   │   ├── ProjeYetkiliKisiReadRepository.cs
+│       │   │   └── ProjeYetkiliKisiWriteRepository.cs
+│       │   ├── Projes
+│       │   │   ├── ProjeReadRepository.cs
+│       │   │   └── ProjeWriteRepository.cs
+│       │   ├── ReadRepository.cs
+│       │   ├── SantiyeIdares
+│       │   │   └── SantiyeIdareWriteRepository.cs
+│       │   ├── SantiyeSirkets
+│       │   │   └── SantiyeSirketWriteRepository.cs
+│       │   ├── Santiyes
+│       │   │   ├── SantiyeReadRepository.cs
+│       │   │   └── SantiyeWriteRepository.cs
+│       │   ├── SiparisTalepTeklifs
+│       │   │   ├── SiparisTalepTeklifReadRepository.cs
+│       │   │   └── SiparisTalepTeklifWriteRepository.cs
+│       │   ├── SirketTedarikci
+│       │   │   ├── SirketTedarikciReadRepository.cs
+│       │   │   └── SirketTedarikciWriteRepository.cs
+│       │   ├── Sirkets
+│       │   │   ├── SirketReadRepository.cs
+│       │   │   └── SirketWriteRepository.cs
+│       │   ├── SozlesmeDokumans
+│       │   │   ├── SozlesmeDokumanReadRepository.cs
+│       │   │   └── SozlesmeDokumanWriteRepository.cs
+│       │   ├── Sozlesmes
+│       │   │   ├── SozlesmeReadRepository.cs
+│       │   │   └── SozlesmeWriteRepository.cs
+│       │   ├── Stoks
+│       │   │   ├── StokReadRepository.cs
+│       │   │   └── StokWriteRepository.cs
+│       │   ├── TalepDetays
+│       │   │   └── TalepDetayReadRepository.cs
+│       │   ├── TalepDokumans
+│       │   │   ├── TalepDokumanReadRepository.cs
+│       │   │   └── TalepDokumanWriteRepository.cs
+│       │   ├── TalepGiders
+│       │   │   ├── TalepGiderReadRepository.cs
+│       │   │   └── TalepGiderWriteRepository.cs
+│       │   ├── TalepMalzemeDetayKontrols
+│       │   │   └── TalepMalzemeDetayKontrolReadRepository.cs
+│       │   ├── TalepMalzemeDetayYorums
+│       │   │   ├── TalepMalzemeDetayYorumReadRepository.cs
+│       │   │   └── TalepMalzemeDetayYorumWriteRepository.cs
+│       │   ├── TalepMalzemeDetays
+│       │   │   ├── TalepMalzemeDetayReadRepository.cs
+│       │   │   └── TalepMalzemeDetayWriteRepository.cs
+│       │   ├── TalepMalzemes
+│       │   │   ├── TalepMalzemeReadRepository.cs
+│       │   │   └── TalepMalzemeWriteRepository.cs
+│       │   ├── TalepTeklifs
+│       │   │   ├── TalepTeklifReadRepository.cs
+│       │   │   └── TalepTeklifWriteRepository.cs
+│       │   ├── Taleps
+│       │   │   ├── TalepReadRepository.cs
+│       │   │   └── TalepWriteRepository.cs
+│       │   ├── TedarikciDokumans
+│       │   │   ├── TedarikciDokumanReadRepository.cs
+│       │   │   └── TedarikciDokumanWriteRepository.cs
+│       │   ├── TedarikciKategoris
+│       │   │   ├── TedarikciKategoriReadRepository.cs
+│       │   │   └── TedarikciKategoriWriteRepository.cs
+│       │   ├── TedarikciKisis
+│       │   │   ├── TedarikciKisiReadRepository.cs
+│       │   │   └── TedarikciKisiWriteRepository.cs
+│       │   ├── TedarikciSubes
+│       │   │   ├── TedarikciSubeReadRepository.cs
+│       │   │   └── TedarikciSubeWriteRepository.cs
+│       │   ├── Tedarikcis
+│       │   │   ├── TedarikciReadRepository.cs
+│       │   │   └── TedarikciWriteRepository.cs
+│       │   ├── UserNots
+│       │   │   ├── UserNotReadRepository.cs
+│       │   │   └── UserNotWriteRepository.cs
+│       │   ├── WriteRepository.cs
+│       │   └── YaklasikMaliyets
+│       │       ├── YaklasikMaliyetReadRepository.cs
+│       │       └── YaklasikMaliyetWriteRepository.cs
+│       ├── ServiceRegistration.cs
+│       ├── Services
+│       │   ├── AltYukleniciService.cs
+│       │   ├── AuthService.cs
+│       │   ├── ClaimService.cs
+│       │   ├── DepoService.cs
+│       │   ├── IdareService.cs
+│       │   ├── IhaleService.cs
+│       │   ├── KategoriService.cs
+│       │   ├── MalzemeService.cs
+│       │   ├── MusteriService.cs
+│       │   ├── PozService.cs
+│       │   ├── ProjeDokumanService.cs
+│       │   ├── ProjeService.cs
+│       │   ├── RoleService.cs
+│       │   ├── SantiyeService.cs
+│       │   ├── SiparisTalepTeklifService.cs
+│       │   ├── SirketService.cs
+│       │   ├── SirketTedarikciService.cs
+│       │   ├── SozlesmeService.cs
+│       │   ├── StokService.cs
+│       │   ├── TalepDetayService.cs
+│       │   ├── TalepDokumanService.cs
+│       │   ├── TalepGiderService.cs
+│       │   ├── TalepMalzemeDetayKontrolService.cs
+│       │   ├── TalepMalzemeDetayService.cs
+│       │   ├── TalepMalzemeDetayYorumService.cs
+│       │   ├── TalepMalzemeService.cs
+│       │   ├── TalepService.cs
+│       │   ├── TalepTeklifService.cs
+│       │   ├── TedarikciDokumanService.cs
+│       │   ├── TedarikciKategoriService.cs
+│       │   ├── TedarikciKisiService.cs
+│       │   ├── TedarikciService.cs
+│       │   ├── TedarikciSubeService.cs
+│       │   ├── TeknikOfisSatinalmaService.cs
+│       │   ├── UserNotService.cs
+│       │   ├── UserService.cs
+│       │   └── YaklasikMaliyetService.cs
+│       ├── UnitOfWork
+│       │   └── UnitOfWork.cs
+│       ├── bin
+│       │   └── Debug
+│       │       └── net6.0
+│       └── obj
+│           └── Debug
+│               └── net6.0
+│                   ├── .NETCoreApp,Version=v6.0.AssemblyAttributes.cs
+│                   ├── Bilicisoft.Ozerka.OfferApp.Persistance.AssemblyInfo.cs
+│                   ├── Bilicisoft.Ozerka.OfferApp.Persistance.GlobalUsings.g.cs
+│                   ├── ref
+│                   └── refint
+└── Presentation
+    └── Bilicisoft.Ozerka.OfferApp.WebAPI
+        ├── .config
+        ├── Controllers
+        │   ├── AltYukleniciController.cs
+        │   ├── AltYukleniciPozAtamaController.cs
+        │   ├── AuthController.cs
+        │   ├── ClaimsController.cs
+        │   ├── DashboardController.cs
+        │   ├── DeposController.cs
+        │   ├── DigerGiderController.cs
+        │   ├── EmailController.cs
+        │   ├── HomeController.cs
+        │   ├── IdaresController.cs
+        │   ├── IhaleController.cs
+        │   ├── IhaleDokumanController.cs
+        │   ├── KategorisController.cs
+        │   ├── MalzemesController.cs
+        │   ├── MusteriController.cs
+        │   ├── MusteriYetkiliKisiController.cs
+        │   ├── PozController.cs
+        │   ├── PozKitabiController.cs
+        │   ├── PozMetrajController.cs
+        │   ├── ProjeController.cs
+        │   ├── ProjeDokumanController.cs
+        │   ├── ProjeYetkiliKisiController.cs
+        │   ├── RolesController.cs
+        │   ├── SantiyesController.cs
+        │   ├── SiparisController.cs
+        │   ├── SirketTedarikcisController.cs
+        │   ├── SirketsController.cs
+        │   ├── SozlesmeController.cs
+        │   ├── SozlesmeDokumanController.cs
+        │   ├── StoksController.cs
+        │   ├── TalepDokumansController.cs
+        │   ├── TalepGidersController.cs
+        │   ├── TalepMalzemesController.cs
+        │   ├── TalepsController.cs
+        │   ├── TedarikcisController.cs
+        │   ├── TeklifsController.cs
+        │   ├── TeknikOfisSatinalmaController.cs
+        │   ├── UsersController.cs
+        │   └── YaklasikMaliyetController.cs
+        ├── Filters
+        │   └── RolePermissionFilter.cs
+        ├── Middeleware
+        │   ├── ExceptionMiddeleware.cs
+        │   └── ExceptionMiddlewareExtensions.cs
+        ├── Program.cs
+        ├── Properties
+        │   └── PublishProfiles
+        ├── Utility
+        │   └── ClientUtility.cs
+        ├── bin
+        │   └── Debug
+        │       └── net6.0
+        │           └── runtimes
+        │               ├── browser
+        │               │   └── lib
+        │               │       └── net6.0
+        │               ├── unix
+        │               │   └── lib
+        │               │       ├── netcoreapp3.0
+        │               │       └── netcoreapp3.1
+        │               ├── win
+        │               │   └── lib
+        │               │       ├── netcoreapp3.0
+        │               │       ├── netcoreapp3.1
+        │               │       └── netstandard2.0
+        │               ├── win-arm
+        │               │   └── native
+        │               ├── win-arm64
+        │               │   └── native
+        │               ├── win-x64
+        │               │   └── native
+        │               └── win-x86
+        │                   └── native
+        ├── obj
+        │   └── Debug
+        │       └── net6.0
+        │           ├── .NETCoreApp,Version=v6.0.AssemblyAttributes.cs
+        │           ├── Bilicisoft.Ozerka.OfferApp.WebAPI.AssemblyInfo.cs
+        │           ├── Bilicisoft.Ozerka.OfferApp.WebAPI.GlobalUsings.g.cs
+        │           ├── Bilicisoft.Ozerka.OfferApp.WebAPI.MvcApplicationPartsAssemblyInfo.cs
+        │           ├── EndpointInfo
+        │           ├── ref
+        │           ├── refint
+        │           └── staticwebassets
+        └── wwwroot
+            ├── Images
+            ├── talep
+            │   ├── 038e8629
+            │   ├── 06318a4d
+            │   ├── 0e9217bf
+            │   ├── 10f608b4
+            │   ├── 350ad57c
+            │   ├── 3646e5ac
+            │   ├── 39c56158
+            │   ├── 4fe93bd1
+            │   ├── 5435441e
+            │   ├── 564bb37d
+            │   ├── 5b7324af
+            │   ├── 5d818cdd
+            │   ├── 6537345f
+            │   ├── 73de3e8c
+            │   ├── 7e733eda
+            │   ├── 8a2cf474
+            │   ├── 9b340c0c
+            │   ├── 9baced8a
+            │   ├── a6d51da9
+            │   ├── aa3d87a2
+            │   ├── aa3d87a2-1
+            │   ├── ade73f0f
+            │   ├── b91c616b
+            │   ├── bacbbfa0
+            │   ├── bb73291a
+            │   ├── c288dde1
+            │   ├── c5f637d5
+            │   ├── c72315e4
+            │   ├── dd6a28f3
+            │   ├── eb377aec
+            │   ├── fbbaf586
+            │   └── fbc140c5
+            ├── teklif
+            │   ├── 10007-22e520-1
+            │   ├── 103-b9ada3-52
+            │   ├── 103-c22c05-51
+            │   ├── 121-7cbb0c-10
+            │   ├── 20003-80bbdc-1
+            │   ├── 20003-f4e401-2
+            │   ├── 3-ce52ac-1
+            │   ├── 3-ef8d46-1
+            │   ├── 40003-3a5ebc-1
+            │   ├── 40003-c850e8-2
+            │   ├── 40005-0bd17f-2
+            │   ├── 40005-7fc745-1
+            │   ├── 54-022058-1
+            │   ├── 65-33705f-2
+            │   ├── 67-5f7f4a-2
+            │   ├── 67-72d184-3
+            │   ├── 74-350e4c-3
+            │   ├── 74-dadd71-2
+            │   ├── 82-36a3ba-1
+            │   ├── 82-848301-1
+            │   ├── 82-bd043f-2
+            │   ├── 82-fe6c6b-2
+            │   ├── 84-4d7f8e-3
+            │   ├── 84-b253af-2
+            │   ├── 92-1d60bb-2
+            │   ├── 92-b2cb22-3
+            │   └── 96-6f159a-2
+            └── uploads
+
+==================================================
+Directory Statistics (.cs files only):
+Total directories: 934
+Total .cs files: 1194
+Total size of .cs files: 0 B
+==================================================

@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Compile Remove="Upload\**" />
+		<Content Remove="Upload\**" />
+		<EmbeddedResource Remove="Upload\**" />
+		<None Remove="Upload\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Dapper" Version="2.1.35" />
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="6.0.25" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="7.0.1">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+		<PackageReference Include="QuestPDF" Version="2025.5.1" />
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+		<PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\Core\Bilicisoft.Ozerka.OfferApp.Application\Bilicisoft.Ozerka.OfferApp.Application.csproj" />
+		<ProjectReference Include="..\..\Infrastructure\Bilicisoft.Ozerka.OfferApp.Infrastructure\Bilicisoft.Ozerka.OfferApp.Infrastructure.csproj" />
+		<ProjectReference Include="..\..\Infrastructure\Bilicisoft.Ozerka.OfferApp.Persistance\Bilicisoft.Ozerka.OfferApp.Persistance.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Folder Include="wwwroot\uploads\" />
+		<Folder Include="wwwroot\resource\product-images\" />
+	</ItemGroup>
+</Project>
