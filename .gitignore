@@ -1,54 +1,22 @@
-# Build outputs
-bin/
-obj/
-out/
-
-# Visual Studio
-.vs/
-.vscode/
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
-
-# Logs and databases  
-*.log
-*.db
-*.sqlite
-Logs/
-
-# Temporary files
-*.tmp
-*.swp
-*.cache
-
-# Package files
-*.nupkg
-*.snupkg
-packages/
-.nuget/
-
-# Environment files
-.env
-.env.local
-appsettings.Development.json
-appsettings.Local.json
-
-# Upload directories
-wwwroot/uploads/
-wwwroot/talep/
-wwwroot/teklif/
-
-# System files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# IDE
-*.idea/
-
-# Test Results
-TestResults/
-[Tt]est[Rr]esult*/
-*.coverage
-*.coveragexml
+node_modules/ 
+*.log 
+.env 
+.DS_Store 
+Thumbs.db 
+*.tmp 
+*.temp 
+.vscode/ 
+.idea/ 
+bin/ 
+obj/ 
+*.user 
+*.suo 
+*.cache 
+*.dll 
+*.exe 
+*.pdb 
+*.vspscc 
+*.vssscc 
+*.bak 
+*.swp 
+*~ 
