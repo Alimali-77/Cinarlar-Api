@@ -20,3 +20,8 @@ obj/
 *.bak 
 *.swp 
 *~ 
+Presentation/Bilicisoft.Ozerka.OfferApp.WebAPI/appsettings.json 
+Presentation/Bilicisoft.Ozerka.OfferApp.WebAPI/appsettings.Development.json 
+appsettings.json 
+appsettings.Development.json 
+appsettings.*.json 
